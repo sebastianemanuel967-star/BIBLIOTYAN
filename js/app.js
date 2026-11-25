@@ -898,7 +898,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Selección diversa y multidisciplinar de alta reputación y descargas (excluye estrictamente audiolibros)
   const MOST_READ_IDS = [2706, 2715, 2713, 2707, 2709, 2710, 2705, 2697, 2701, 2613];
   // Selección editorial de obras cumbre complementarias (cero solapamiento con Lo más leído)
-  const EDITORIAL_SELECTION_IDS = [1453, 1519, 1491, 1476, 1411, 2695, 603, 2089, 2626, 2611];
+  const EDITORIAL_SELECTION_IDS = [2725, 2723, 2719, 2727, 2717, 2729, 2724, 2728, 2720, 2730];
 
   function renderShelfBooks(shelfId, bookIds) {
     const shelf = document.getElementById(shelfId);
@@ -1094,6 +1094,8 @@ document.addEventListener('DOMContentLoaded', () => {
         matchesCategory = (book.author && book.author.toLowerCase().includes('brian tracy')) || (book.collection && book.collection.includes('Brian Tracy'));
       } else if (state.currentFilter === 'Robert Greene' || state.currentFilter === 'Colección Robert Greene' || state.currentFilter === 'ROBERT GREENE') {
         matchesCategory = (book.author && book.author.toLowerCase().includes('robert greene')) || (book.collection && book.collection.includes('Robert Greene'));
+      } else if (state.currentFilter === 'Carlos Ruiz Zafón' || state.currentFilter === 'Colección Carlos Ruiz Zafón' || state.currentFilter === 'CARLOS RUIZ ZAFÓN') {
+        matchesCategory = (book.author && book.author.toLowerCase().includes('zaf')) || (book.collection && book.collection.includes('Zaf'));
       } else if (state.currentFilter === 'Jacobo Grinberg' || state.currentFilter === 'Colección Jacobo Grinberg' || state.currentFilter === 'JACOBO GRINBERG') {
         matchesCategory = (book.author && book.author.toLowerCase().includes('grinberg')) || (book.collection && book.collection.includes('Grinberg'));
       } else if (state.currentFilter === 'LIBROS EMPRENDEDORES' || state.currentFilter === 'Colección Emprendedores') {

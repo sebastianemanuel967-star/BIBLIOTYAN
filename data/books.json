@@ -40558,5 +40558,425 @@
                            "targetAudience":  "Periodistas, copywriters, directores de marketing, oradores y ejecutivos que necesitan comunicarse con contundencia y magnetismo.",
                            "aiSummary":  "Manual ameno y práctico de Carlos Salas (149 pp.) que revela los trucos de la neurocomunicación y el storytelling para convertir cualquier texto en una lectura adictiva."
                        }
+    },
+    {
+        "id":  2717,
+        "title":  "Coraline",
+        "author":  "Neil Gaiman",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Fantasía Oscura, Literatura Juvenil, Misterio y Realidades Paralelas",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2717_coraline-neil-gaiman.pdf",
+        "pages":  124,
+        "year":  2002,
+        "language":  "Español",
+        "description":  "Una de las obras más aclamadas de la fantasía gótica contemporánea escrita por Neil Gaiman. Al cruzar una misteriosa puerta clausurada en su nueva casa, la joven Coraline descubre un mundo aparentemente fascinante donde una \u0027Otra Madre\u0027 y un \u0027Otro Padre\u0027 con botones por ojos le ofrecen atenciones interminables. Pronto descubrirá una trampa siniestra que pondrá a prueba su ingenio, valor y determinación para rescatar a su verdadera familia.",
+        "cover":  "covers/c-2717-coraline-neil-gaiman-front.jpg",
+        "downloads":  485,
+        "featured":  true,
+        "collection":  "Colección Clásicos Contemporáneos",
+        "aiAnalysis":  {
+                           "genre":  "Fantasía Oscura, Cuento Gótico \u0026 Aventura Juvenil",
+                           "vibe":  "Intrigante, Sobrenatural, Valiente \u0026 Fascinante",
+                           "keyConcepts":  [
+                                               "La Valentía Auténtica: Actuar a Pesar del Miedo",
+                                               "El Peligro de lo Aparentemente Perfecto y Fascinante",
+                                               "La Otra Madre y el Símbolo de los Ojos de Botón",
+                                               "El Vínculo Familiar y la Aceptación de la Realidad",
+                                               "El Gato Negro como Guía entre Dimensiones"
+                                           ],
+                           "targetAudience":  "Amantes de la fantasía oscura, el misterio y la narrativa sobrenatural de Neil Gaiman en todas las edades.",
+                           "aiSummary":  "Clásico moderno de Neil Gaiman (124 pp.) que narra con maestría y suspenso el viaje de Coraline para derrotar una entidad espectral y descubrir el verdadero significado del coraje."
+                       }
+    },
+    {
+        "id":  2718,
+        "title":  "Cuentos para entender el mundo",
+        "author":  "Eloy Moreno",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Relatos Filosóficos, Sabiduría Práctica, Crecimiento Emocional y Auto-reflexión",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2718_cuentos-para-entender-el-mundo-eloy-moreno.pdf",
+        "pages":  69,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Eloy Moreno rescata, reinterpreta y adapta con sensibilidad contemporánea relatos ancestrales y parábolas populares de diversas culturas del planeta. Diseñados para lectores de cualquier edad, estos cuentos desentrañan las verdades esenciales sobre la empatía, la perseverancia, el desapego, el amor propio y la capacidad humana de transformar la perspectiva ante la adversidad.",
+        "cover":  "covers/c-2718-cuentos-para-entender-el-mundo-eloy-moreno-front.jpg",
+        "downloads":  475,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Parábolas Filosóficas, Sabiduría Cotidiana \u0026 Crecimiento Humano",
+                           "vibe":  "Cálido, Emotivo, Lúcido \u0026 Sanador",
+                           "keyConcepts":  [
+                                               "La Sabiduría de las Parábolas y Cuentos Ancestrales",
+                                               "El Poder de Cambiar la Perspectiva ante las Dificultades",
+                                               "Valores Esenciales: Humildad, Generosidad y Paciencia",
+                                               "Desaprender Prejuicios y Descubrir lo Esencial",
+                                               "Cuentos para Todas las Edades que Dejan Huella"
+                                           ],
+                           "targetAudience":  "Familias, educadores y lectores que buscan fábulas inspiradoras y lecciones de vida reconfortantes y profundas.",
+                           "aiSummary":  "Hermosa compilación de Eloy Moreno (69 pp.) que moderniza relatos tradicionales para invitar a reflexionar sobre las prioridades humanas y el sentido de vivir con propósito."
+                       }
+    },
+    {
+        "id":  2719,
+        "title":  "Cómo ganar amigos e influir sobre las personas (Edición Revisada)",
+        "author":  "Dale Carnegie",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Relaciones Humanas, Comunicación Persuasiva, Liderazgo y Empatía Social",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2719_como-ganar-amigos-e-influir-sobre-las-personas-dale-carnegie.pdf",
+        "pages":  286,
+        "year":  1936,
+        "language":  "Español",
+        "description":  "El tratado definitivo y más vendido de la historia sobre relaciones humanas y habilidades interpersonales. Dale Carnegie entrega principios imperecederos para conectar auténticamente con los demás: interesarse genuinamente por la otra persona, escuchar activamente, elogiar con sinceridad, evitar discusiones estériles y liderar inspirando entusiasmo sin generar resentimientos.",
+        "cover":  "covers/c-2719-como-ganar-amigos-e-influir-sobre-las-personas-front.jpg",
+        "downloads":  498,
+        "featured":  true,
+        "collection":  "Colección Clásicos del Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Habilidades Sociales, Comunicación Asertiva \u0026 Liderazgo",
+                           "vibe":  "Práctico, Clásico, Persuasivo \u0026 Fundamental",
+                           "keyConcepts":  [
+                                               "Las Tres Técnicas Fundamentales para Tratar con la Gente",
+                                               "Seis Maneras de Agradar y Generar Confianza Inmediata",
+                                               "Cómo Lograr que los Demás Piensen como Tú sin Enfrentamientos",
+                                               "Ser un Líder: Cambiar a las Personas sin Ofenderlas",
+                                               "El Elogio Sincero frente a la Adulación Superficial"
+                                           ],
+                           "targetAudience":  "Profesionales, negociadores, líderes de equipo y cualquier persona interesada en mejorar radicalmente su comunicación e influencia.",
+                           "aiSummary":  "El libro de relaciones humanas más influyente del siglo XX (286 pp.), indispensable para construir vínculos afectivos, laborales y de liderazgo sólidos y duraderos."
+                       }
+    },
+    {
+        "id":  2720,
+        "title":  "El juego del ángel",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Novela Gótica, Misterio Literario, Barcelona Años 20 y El Cementerio de los Libros Olvidados",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2720_el-juego-del-angel-carlos-ruiz-zafon.pdf",
+        "pages":  362,
+        "year":  2008,
+        "language":  "Español",
+        "description":  "Segunda entrega magistral del universo de \u0027El Cementerio de los Libros Olvidados\u0027. En la Barcelona turbulenta de los años 1920, el joven y atormentado escritor David Martín recibe una oferta millonaria del enigmático editor Andreas Corelli para crear un libro sin precedentes. Una trama hipnótica sobre la creación artística, la pasión desenfrenada, pactos oscuros y secretos sepultados en la bruma de la ciudad condal.",
+        "cover":  "covers/c-2720-el-juego-del-angel-carlos-ruiz-zafon-front.jpg",
+        "downloads":  492,
+        "featured":  true,
+        "collection":  "El Cementerio de los Libros Olvidados",
+        "aiAnalysis":  {
+                           "genre":  "Misterio Gótico, Ficción Literaria \u0026 Suspenso Psicológico",
+                           "vibe":  "Atmisférico, Hipnótico, Fascinante \u0026 Oscuro",
+                           "keyConcepts":  [
+                                               "El Dilema Faústico de la Creación Literaria",
+                                               "El Enigma de Andreas Corelli y la Casa de la Torre",
+                                               "La Barcelona de los Años Veinte y sus Callejones Sombríos",
+                                               "El Cementerio de los Libros Olvidados como Santuario Sagrado",
+                                               "La Obsesión Artística y el Precio de la Inmortalidad"
+                                           ],
+                           "targetAudience":  "Amantes del misterio, la gran literatura narrativa y los seguidores incondicionales del universo de Carlos Ruiz Zafón.",
+                           "aiSummary":  "Fascinante novela de Carlos Ruiz Zafón (362 pp.) repleta de intriga gótica, magia literaria y amor por los libros en el corazón de Barcelona."
+                       }
+    },
+    {
+        "id":  2721,
+        "title":  "El palacio de la medianoche",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Trilogía de la Niebla, Aventura Juvenil, Calcuta y Misterio Sobrenatural",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2721_el-palacio-de-la-medianoche-carlos-ruiz-zafon.pdf",
+        "pages":  207,
+        "year":  1994,
+        "language":  "Español",
+        "description":  "Segunda entrega de la célebre \u0027Trilogía de la Niebla\u0027. Ambientada en la mística y ardiente Calcuta de mayo de 1932, un grupo de siete jóvenes criados en un orfanato fundan la Chowbar Society, jurando protegerse siempre. Al cumplir dieciséis años, una temible sombra de fuego ligada a una locomotora espectral emerge de las ruinas del Palacio de la Medianoche para cobrarse una deuda de sangre.",
+        "cover":  "covers/c-2721-el-palacio-de-la-medianoche-carlos-ruiz-zafon-front.jpg",
+        "downloads":  478,
+        "featured":  true,
+        "collection":  "Trilogía de la Niebla",
+        "aiAnalysis":  {
+                           "genre":  "Aventura Gótica, Fantasía \u0026 Misterio Juvenil",
+                           "vibe":  "Épico, Ardiente, Melancólico \u0026 Emocionante",
+                           "keyConcepts":  [
+                                               "La Hermandad de la Chowbar Society y la Lealtad",
+                                               "La Locomotora de Fuego y el Asesino Espectral Jawahal",
+                                               "Los Secretos del Orfanato de San Patricio",
+                                               "La Atmósfera Exótica y Sofocante de Calcuta",
+                                               "El Sacrificio Heroico y la Búsqueda de Identidad"
+                                           ],
+                           "targetAudience":  "Lectores de aventuras de misterio, novelas de formación y seguidores de la narrativa juvenil de Zafón.",
+                           "aiSummary":  "Apasionante novela juvenil de Carlos Ruiz Zafón (207 pp.) que combina amistad inquebrantable, mitos oscuros y acción trepidante en la India colonial."
+                       }
+    },
+    {
+        "id":  2722,
+        "title":  "El príncipe de la niebla",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Trilogía de la Niebla, Suspenso Gótico, Misterio Marino y Pactos Ocultos",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2722_el-principe-de-la-niebla-carlos-ruiz-zafon.pdf",
+        "pages":  139,
+        "year":  1993,
+        "language":  "Español",
+        "description":  "La deslumbrante primera novela que dio a conocer al mundo el genio de Carlos Ruiz Zafón (ganadora del Premio Edebé). Durante la Segunda Guerra Mundial, la familia Carver se traslada a un pueblo costero del Atlántico huyendo del conflicto. En su nueva casa frente al mar, rodeada por un jardín de estatuas sumergidas en la niebla y un barco hundido hace décadas, despierta el siniestro y diabólico Dr. Caín, el Príncipe de la Niebla.",
+        "cover":  "covers/c-2722-el-principe-de-la-niebla-carlos-ruiz-zafon-front.jpg",
+        "downloads":  488,
+        "featured":  true,
+        "collection":  "Trilogía de la Niebla",
+        "aiAnalysis":  {
+                           "genre":  "Suspenso Gótico, Cuento de Hadas Oscuro \u0026 Misterio Costero",
+                           "vibe":  "Evocador, Escalofriante, Poético \u0026 Cautivador",
+                           "keyConcepts":  [
+                                               "La Figura Maléfica del Dr. Caín y los Deseos a Cambio de Almas",
+                                               "El Jardín de Estatuas con Forma de Circo Maldito",
+                                               "El Naufragio del Buque Orpheus y el Faro Olvidado",
+                                               "El Paso Ineludible de la Niñez a la Madurez",
+                                               "La Niebla como Metáfora del Destino y lo Desconocido"
+                                           ],
+                           "targetAudience":  "Lectores de misterio gótico, ficción marítima y cualquiera que desee adentrarse en los orígenes del talento narrativo de Zafón.",
+                           "aiSummary":  "La obra inaugural de Carlos Ruiz Zafón (139 pp.), un clásico del misterio español contemporáneo lleno de atmósfera, magia oscura y tensión constante."
+                       }
+    },
+    {
+        "id":  2723,
+        "title":  "El Principito",
+        "author":  "Antoine de Saint-Exupéry",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Fábula Filosófica, Literatura Universal, Amistad, Amor y Esencia Humana",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2723_el-principito-antoine-de-saint-exupery.pdf",
+        "pages":  64,
+        "year":  1943,
+        "language":  "Español",
+        "description":  "La fábula poética y filosófica más amada de la literatura universal, traducida a cientos de idiomas. Tras averiarse su avión en mitad del desierto del Sahara, un aviador conoce a un singular niño de cabellos dorados procedente del diminuto asteroide B-612. A través de sus visitas a diferentes planetas y sus diálogos con el zorro y su amada rosa, el libro desvela verdades eternas: \u0027Lo esencial es invisible a los ojos; solo se ve bien con el corazón\u0027.",
+        "cover":  "covers/c-2723-el-principito-antoine-de-saint-exupery-front.jpg",
+        "downloads":  500,
+        "featured":  true,
+        "collection":  "Colección Clásicos Universales",
+        "aiAnalysis":  {
+                           "genre":  "Fábula Poética, Filosofía Existencial \u0026 Literatura Clásica",
+                           "vibe":  "Tierno, Profundo, Inmortal \u0026 Universal",
+                           "keyConcepts":  [
+                                               "La Mirada Limpia de la Infancia frente a la Rutina Adulta",
+                                               "La Rosa y el Sentido del Cuidado y la Responsabilidad",
+                                               "El Zorro y el Arte de Crear Vínculos (\u0027Domesticar\u0027)",
+                                               "La Crítica a la Avaricia, la Burocracia y la Soberbia Humana",
+                                               "Lo Esencial es Invisible a los Ojos"
+                                           ],
+                           "targetAudience":  "Lectores de todas las edades, niños y adultos que deseen reconectar con la inocencia, el asombro y los valores puros del alma.",
+                           "aiSummary":  "La obra cumbre de Antoine de Saint-Exupéry (64 pp.) con sus acuarelas originales, un testamento poético inmortal sobre el amor, la amistad y el sentido de vivir."
+                       }
+    },
+    {
+        "id":  2724,
+        "title":  "Invisible",
+        "author":  "Eloy Moreno",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Novela Emocional, Superación, Empatía, Acoso Escolar y Valentía",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2724_invisible-eloy-moreno.pdf",
+        "pages":  214,
+        "year":  2018,
+        "language":  "Español",
+        "description":  "¿Quién no ha deseado alguna vez ser invisible? ¿Quién no ha deseado alguna vez dejar de serlo? Aclamada por cientos de miles de lectores en todo el mundo, \u0027Invisible\u0027 de Eloy Moreno narra a través de los ojos de un niño con supuestos superpoderes una historia desgarradora y conmovedora sobre el bullying, el dolor del silencio y la importancia vital de los verdaderos amigos que se atreven a mirar y tender una mano.",
+        "cover":  "covers/c-2724-invisible-eloy-moreno-front.jpg",
+        "downloads":  490,
+        "featured":  true,
+        "collection":  "Colección Ficción Emocional",
+        "aiAnalysis":  {
+                           "genre":  "Ficción Social, Drama Emocional \u0026 Novela de Formación",
+                           "vibe":  "Conmovedor, Valiente, Realista \u0026 Transformador",
+                           "keyConcepts":  [
+                                               "El Superpoder de la Invisibilidad como Refugio ante el Dolor",
+                                               "El Silencio Cómplice y la Importancia de No Mirar Hacia Otro Lado",
+                                               "La Verdad Detrás de las Heridas Invisibles",
+                                               "El Monstruo del Acoso y el Poder de la Empatía Comunitaria",
+                                               "La Amistad Genuina como Salvavidas Emocional"
+                                           ],
+                           "targetAudience":  "Jóvenes, padres, docentes y cualquier lector sensible a las historias de resiliencia y empatía humana.",
+                           "aiSummary":  "Novela fenómeno de Eloy Moreno (214 pp.) que remueve conciencias al abordar con delicadeza e impacto el acoso escolar y el valor de romper el silencio."
+                       }
+    },
+    {
+        "id":  2725,
+        "title":  "La sombra del viento",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Novela de Éxito Mundial, Misterio, El Cementerio de los Libros Olvidados y Barcelona",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2725_la-sombra-del-viento-carlos-ruiz-zafon.pdf",
+        "pages":  505,
+        "year":  2001,
+        "language":  "Español",
+        "description":  "Una de las novelas en español más leídas, traducidas y galardonadas de todos los tiempos. Una mañana de 1945 en Barcelona, el señor Sempere lleva a su hijo Daniel al secreto Cementerio de los Libros Olvidados para que elija un volumen. Daniel escoge \u0027La sombra del viento\u0027, de un maldito Julián Carax. Esta elección desata una vorágine de pasiones prohibidas, asesinatos, sombras del pasado y la entrada en su vida del inolvidable Fermín Romero de Torres.",
+        "cover":  "covers/c-2725-la-sombra-del-viento-carlos-ruiz-zafon-front.jpg",
+        "downloads":  500,
+        "featured":  true,
+        "collection":  "El Cementerio de los Libros Olvidados",
+        "aiAnalysis":  {
+                           "genre":  "Novela Histórica, Misterio Literario \u0026 Romance Gótico",
+                           "vibe":  "Magistral, Inolvidable, Brillante \u0026 Apasionante",
+                           "keyConcepts":  [
+                                               "El Santuario del Cementerio de los Libros Olvidados",
+                                               "La Figura Trágica del Autor Maldito Julián Carax",
+                                               "El Incomparable Fermín Romero de Torres y su Lealtad",
+                                               "El Inspector Fumero y la Tiranía del Miedo en la Posguerra",
+                                               "El Poder Redentor de los Libros y el Amor Prohibido"
+                                           ],
+                           "targetAudience":  "Lectores voraces, amantes del misterio y cualquier persona que adore la literatura que atrapa desde la primera página.",
+                           "aiSummary":  "Obra maestra contemporánea de Carlos Ruiz Zafón (505 pp.) que devolvió el placer puro de la lectura a millones de personas en más de cincuenta países."
+                       }
+    },
+    {
+        "id":  2726,
+        "title":  "Las luces de septiembre",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Trilogía de la Niebla, Misterio Gótico, Autómatas y Costa de Normandía",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2726_las-luces-de-septiembre-carlos-ruiz-zafon.pdf",
+        "pages":  189,
+        "year":  1995,
+        "language":  "Español",
+        "description":  "Cierre deslumbrante de la \u0027Trilogía de la Niebla\u0027. En el verano de 1937, la familia Sauvelle se traslada a la costa de Normandía, donde la madre acepta un empleo en la misteriosa mansión Cravenmoore, residencia del excéntrico fabricante de juguetes e inventor de autómatas Lazarus Jann. En medio de extrañas luces que parpadean en el faro abandonado de la isla, Irene y el pescador Ismael descubren un secreto sombrío que amenaza sus vidas.",
+        "cover":  "covers/c-2726-las-luces-de-septiembre-carlos-ruiz-zafon-front.jpg",
+        "downloads":  480,
+        "featured":  true,
+        "collection":  "Trilogía de la Niebla",
+        "aiAnalysis":  {
+                           "genre":  "Misterio Gótico, Fantasía Romántica \u0026 Aventura",
+                           "vibe":  "Misterioso, Romántico, Poético \u0026 Cautivador",
+                           "keyConcepts":  [
+                                               "La Mansión de Cravenmoore y el Enigma de los Autómatas Vivientes",
+                                               "Las Luces Espectrales en el Faro de la Isla Olvidada",
+                                               "El Primer Amor Entre Nieblas y Acantilados",
+                                               "El Secreto de la Sombra y el Precio de Desafiar la Muerte",
+                                               "La Melancolía del Fin de la Juventud"
+                                           ],
+                           "targetAudience":  "Jóvenes y adultos que disfrutan del suspenso poético, la ciencia fantástica y la atmósfera gótica de Zafón.",
+                           "aiSummary":  "Tercera y última entrega de la Trilogía de la Niebla (189 pp.), donde Carlos Ruiz Zafón destila romance, intriga de autómatas y emoción en Normandía."
+                       }
+    },
+    {
+        "id":  2727,
+        "title":  "Marina",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Novela de Culto, Gótico Romántico, Barcelona Años 70 y Secreto Inmortal",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2727_marina-carlos-ruiz-zafon.pdf",
+        "pages":  274,
+        "year":  1999,
+        "language":  "Español",
+        "description":  "La novela predilecta y más personal del propio Carlos Ruiz Zafón (\u0027De todas las obras que he escrito, Marina es una de mis favoritas\u0027). En la Barcelona de 1979, el interno Óscar Drai se escapa de su colegio para explorar palacetes modernistas en Sarrià. Allí conoce a Marina, una chica fascinante y enigmática. Juntos seguirán a una dama vestida de terciopelo negro hasta un cementerio secreto, desenterrando el siniestro misterio de la Vovelis y el Teatro de los Autómatas.",
+        "cover":  "covers/c-2727-marina-carlos-ruiz-zafon-front.jpg",
+        "downloads":  495,
+        "featured":  true,
+        "collection":  "Colección Clásicos Contemporáneos",
+        "aiAnalysis":  {
+                           "genre":  "Romance Gótico, Misterio Sobrenatural \u0026 Ficción Urbana",
+                           "vibe":  "Trágico, Poético, Inolvidable \u0026 Desgarrador",
+                           "keyConcepts":  [
+                                               "El Encuentro de Óscar Drai y la Inolvidable Marina",
+                                               "El Símbolo de la Mariposa Negra y la Empresa Vovelis",
+                                               "La Obsesión de Mijail Kolvenik por Burlar a la Muerte",
+                                               "La Barcelona de Sombras, Jardines Ocultos e Inviernos Grises",
+                                               "La Belleza Trágica de lo Efímero y la Despedida"
+                                           ],
+                           "targetAudience":  "Lectores apasionados por las historias de amor inolvidables, el suspenso literario y la prosa lírica de Zafón.",
+                           "aiSummary":  "La joya más emotiva y desgarradora de Carlos Ruiz Zafón (274 pp.), puente directo entre su narrativa juvenil y El Cementerio de los Libros Olvidados."
+                       }
+    },
+    {
+        "id":  2728,
+        "title":  "Obras completas (1975-1985)",
+        "author":  "Jorge Luis Borges",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Poesía, Ensayo Filosófico, Cuentos Fantásticos y Literatura Universal",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2728_obras-completas-1975-1985-jorge-luis-borges.pdf",
+        "pages":  520,
+        "year":  1989,
+        "language":  "Español",
+        "description":  "Monumental compendio editorial de la última y más madura década creativa del genio argentino Jorge Luis Borges. Reúne textos indispensables como \u0027El libro de arena\u0027, \u0027La rosa profunda\u0027, \u0027La moneda de hierro\u0027, \u0027Historia de la noche\u0027, \u0027Siete noches\u0027, \u0027La cifra\u0027 y \u0027Los conjurados\u0027. Una travesía incomparable por laberintos, tigres, espejos, tiempo circular, filosofía oriental y la devoción eterna por la palabra exacta.",
+        "cover":  "covers/c-2728-obras-completas-1975-1985-jorge-luis-borges-front.jpg",
+        "downloads":  485,
+        "featured":  true,
+        "collection":  "Colección Clásicos del Pensamiento",
+        "aiAnalysis":  {
+                           "genre":  "Literatura Clásica, Poesía Metafísica \u0026 Cuento Filosófico",
+                           "vibe":  "Erudito, Eterno, Metafísico \u0026 Sublíme",
+                           "keyConcepts":  [
+                                               "El Laberinto, el Tiempo Circular y el Infinito",
+                                               "La Filosofía de la Ceguera y la Belleza de la Memoria",
+                                               "El Libro de Arena y la Paradoja de los Textos Sin Fin",
+                                               "Las Conferencias de Siete Noches: La Divina Comedia y el Budismo",
+                                               "El Rigor Lingüístico y la Ironía Borgiana Inmortal"
+                                           ],
+                           "targetAudience":  "Escritores, estudiantes de letras, filósofos y cualquier lector amante de la máxima cumbre de la literatura en lengua española.",
+                           "aiSummary":  "Volumen culminante de las Obras Completas de Jorge Luis Borges (520 pp., Emecé), que reúne los poemarios, ensayos y relatos fantásticos de su época de plenitud."
+                       }
+    },
+    {
+        "id":  2729,
+        "title":  "Tan poca vida",
+        "author":  "Hanya Yanagihara",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Ficción Contemporánea, Amistad Incondicional, Trauma, Nueva York y Resiliencia",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2729_tan-poca-vida-hanya-yanagihara.pdf",
+        "pages":  986,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Una de las novelas más poderosas, impactantes y laureadas de la literatura contemporánea (finalista del Booker Prize y del National Book Award). Sigue la vida de cuatro compañeros de universidad en Nueva York: Willem, Malcolm, JB y, sobre todo, Jude St. Francis, un abogado brillante marcado por un pasado desolador. Una exploración sobrecogedora y monumental sobre los límites de la resistencia humana, el trauma y la fuerza redentora de la amistad.",
+        "cover":  "covers/c-2729-tan-poca-vida-hanya-yanagihara-front.jpg",
+        "downloads":  495,
+        "featured":  true,
+        "collection":  "Colección Clásicos Contemporáneos",
+        "aiAnalysis":  {
+                           "genre":  "Ficción Literaria, Drama Psicológico \u0026 Épica Emocional",
+                           "vibe":  "Devastador, Monumental, Luminoso \u0026 Profundamente Humano",
+                           "keyConcepts":  [
+                                               "La Amistad Incondicional como Pilar de Supervivencia",
+                                               "El Trauma Infantil y la Lucha Contra la Autodestrucción",
+                                               "La Nueva York Bohemio-Profesional a lo Largo de las Décadas",
+                                               "El Vínculo Paternal Adoptivo y el Amor Sin Condiciones",
+                                               "Los Límites del Consuelo y la Fragilidad de la Existencia"
+                                           ],
+                           "targetAudience":  "Lectores de grandes novelas contemporáneas, exploradores de la psicología humana profunda y de historias inolvidables.",
+                           "aiSummary":  "Obra colosal de Hanya Yanagihara (986 pp., Lumen) que retrata con un pulso emocional demoledor la lucha de un hombre por sobrevivir a sus propios recuerdos."
+                       }
+    },
+    {
+        "id":  2730,
+        "title":  "Tetralogía El Cementerio de los Libros Olvidados: La sombra del viento, El juego del ángel, El prisionero del cielo, El laberinto de los espíritus",
+        "author":  "Carlos Ruiz Zafón",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Tetralogía Completa, Misterio Gótico, Saga Literaria y Barcelona Mágica",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2730_tetralogia-el-cementerio-de-los-libros-olvidados-carlos-ruiz-zafon.pdf",
+        "pages":  2367,
+        "year":  2016,
+        "language":  "Español",
+        "description":  "El gran ciclo novelístico de Carlos Ruiz Zafón reunido por primera vez en un único e impresionante volumen de más de dos mil trescientas páginas. Contiene las cuatro novelas interconectadas: \u0027La sombra del viento\u0027, \u0027El juego del ángel\u0027, \u0027El prisionero del cielo\u0027 y la apoteosis final \u0027El laberinto de los espíritus\u0027, coronada por la inolvidable Alicia Gris. Una de las mayores sagas narrativas de la literatura moderna en lengua castellana.",
+        "cover":  "covers/c-2730-tetralogia-el-cementerio-de-los-libros-olvidados-front.jpg",
+        "downloads":  500,
+        "featured":  true,
+        "collection":  "El Cementerio de los Libros Olvidados",
+        "aiAnalysis":  {
+                           "genre":  "Saga Gótica Integral, Épica Literaria \u0026 Novela Total",
+                           "vibe":  "Monumental, Soberbio, Completo \u0026 Legendario",
+                           "keyConcepts":  [
+                                               "La Tetralogía Completa en un Solo Volumen Monumental",
+                                               "La Red Intrincada que Une a David Martín, Daniel Sempere y Alicia Gris",
+                                               "La Culminación de la Trama de Carax, Corelli y el Inspector Fumero",
+                                               "El Homenaje Definitivo al Arte de Contar Historias",
+                                               "El Mapa Completo de la Barcelona Mágica y Secreta"
+                                           ],
+                           "targetAudience":  "Coleccionistas, lectores de grandes sagas literarias y devotos del universo entero de Carlos Ruiz Zafón.",
+                           "aiSummary":  "La edición definitiva y total del ciclo \u0027El Cementerio de los Libros Olvidados\u0027 (2.367 pp., Planeta), que reúne las cuatro novelas cumbres de Carlos Ruiz Zafón."
+                       }
     }
 ]
