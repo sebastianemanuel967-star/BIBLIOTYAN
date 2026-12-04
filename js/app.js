@@ -699,7 +699,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else if (targetCat === 'Jacobo Grinberg') {
         showToast('Colección Jacobo Grinberg', 'Explorando la Teoría Sintérgica, Neuroalgoritmos y Chamanismo');
       } else if (targetCat === 'Carlos Ruiz Zafón') {
-        const zCount = (typeof BOOKS !== 'undefined' && Array.isArray(BOOKS)) ? BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('zaf')) || (b.collection && b.collection.includes('Zaf'))).length : 7;
+        const zCount = (typeof BOOKS !== 'undefined' && Array.isArray(BOOKS)) ? BOOKS.filter(b => (b.author && (b.author.toLowerCase().includes('zafón') || b.author.toLowerCase().includes('zafon'))) || (b.collection && (b.collection.toLowerCase().includes('zafón') || b.collection.toLowerCase().includes('zafon')))).length : 7;
         showToast('Colección Carlos Ruiz Zafón', `Explorando las ${zCount} obras de Carlos Ruiz Zafón sobre misterio, Barcelona y El Cementerio de los Libros Olvidados`);
       } else if (targetCat === 'HARVARD LIBROS') {
         const hbrCount = getHarvardBookCount();
@@ -1107,7 +1107,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else if (state.currentFilter === 'Robert Greene' || state.currentFilter === 'Colección Robert Greene' || state.currentFilter === 'ROBERT GREENE') {
         matchesCategory = (book.author && book.author.toLowerCase().includes('robert greene')) || (book.collection && book.collection.includes('Robert Greene'));
       } else if (state.currentFilter === 'Carlos Ruiz Zafón' || state.currentFilter === 'Colección Carlos Ruiz Zafón' || state.currentFilter === 'CARLOS RUIZ ZAFÓN') {
-        matchesCategory = (book.author && book.author.toLowerCase().includes('zaf')) || (book.collection && book.collection.includes('Zaf'));
+        matchesCategory = (book.author && (book.author.toLowerCase().includes('zafón') || book.author.toLowerCase().includes('zafon'))) || (book.collection && (book.collection.toLowerCase().includes('zafón') || book.collection.toLowerCase().includes('zafon')));
       } else if (state.currentFilter === 'Jacobo Grinberg' || state.currentFilter === 'Colección Jacobo Grinberg' || state.currentFilter === 'JACOBO GRINBERG') {
         matchesCategory = (book.author && book.author.toLowerCase().includes('grinberg')) || (book.collection && book.collection.includes('Grinberg'));
       } else if (state.currentFilter === 'LIBROS EMPRENDEDORES' || state.currentFilter === 'Colección Emprendedores') {
@@ -2246,7 +2246,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('brian tracy')) || (b.collection && b.collection.includes('Brian Tracy'))).length;
     const rgCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('robert greene')) || (b.collection && b.collection.includes('Robert Greene'))).length;
     const jgCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('grinberg')) || (b.collection && b.collection.includes('Grinberg'))).length;
-    const zCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('zaf')) || (b.collection && b.collection.includes('Zaf'))).length;
+    const zCount = BOOKS.filter(b => (b.author && (b.author.toLowerCase().includes('zafón') || b.author.toLowerCase().includes('zafon'))) || (b.collection && (b.collection.toLowerCase().includes('zafón') || b.collection.toLowerCase().includes('zafon')))).length;
     const dCount = BOOKS.filter(b => b.category === 'PARA DUMMIES' || (b.collection && b.collection.includes('Dummies'))).length;
     const hCount = BOOKS.filter(b => b.category === 'BREVE HISTORIA' || (b.collection && b.collection.includes('Breve Historia'))).length;
     const hbrCount = BOOKS.filter(b => b.category === 'HARVARD LIBROS' || (b.collection && b.collection.includes('Harvard'))).length;
