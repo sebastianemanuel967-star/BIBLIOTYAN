@@ -460,6 +460,10 @@ document.addEventListener('DOMContentLoaded', () => {
         params.set('coleccion', 'jacobo-grinberg');
         params.delete('categoria');
         params.delete('cat');
+      } else if (categoryName === 'Carlos Ruiz Zafón' || categoryName === 'Colección Carlos Ruiz Zafón') {
+        params.set('coleccion', 'carlos-ruiz-zafon');
+        params.delete('categoria');
+        params.delete('cat');
       } else if (categoryName === 'HARVARD LIBROS') {
         params.set('coleccion', 'harvard-libros');
         params.delete('categoria');
@@ -527,6 +531,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const isMatch = (btn.id === 'cardColTracy' && (categoryName === 'Brian Tracy' || categoryName === 'Colección Brian Tracy')) ||
                       (btn.id === 'cardColGreene' && (categoryName === 'Robert Greene' || categoryName === 'Colección Robert Greene')) ||
                       (btn.id === 'cardColGrinberg' && (categoryName === 'Jacobo Grinberg' || categoryName === 'Colección Jacobo Grinberg')) ||
+                      (btn.id === 'cardColZafon' && (categoryName === 'Carlos Ruiz Zafón' || categoryName === 'Colección Carlos Ruiz Zafón')) ||
                       (btn.id === 'cardColDummies' && (categoryName === 'PARA DUMMIES' || categoryName === 'Colección Para Dummies')) ||
                       (btn.id === 'cardColHistoria' && (categoryName === 'BREVE HISTORIA' || categoryName === 'Colección Breve Historia')) ||
                       (btn.id === 'cardColHarvard' && (categoryName === 'HARVARD LIBROS' || categoryName === 'Colección Harvard Libros')) ||
@@ -655,6 +660,8 @@ document.addEventListener('DOMContentLoaded', () => {
         targetCat = 'Robert Greene';
       } else if (cleanSlug === 'jacobo-grinberg' || cleanSlug === 'grinberg' || cleanSlug.includes('grinberg')) {
         targetCat = 'Jacobo Grinberg';
+      } else if (cleanSlug === 'carlos-ruiz-zafon' || cleanSlug === 'ruiz-zafon' || cleanSlug === 'zafon' || cleanSlug.includes('zafon')) {
+        targetCat = 'Carlos Ruiz Zafón';
       } else if (cleanSlug === 'harvard' || cleanSlug === 'harvard-libros' || cleanSlug.includes('harvard')) {
         targetCat = 'HARVARD LIBROS';
       } else if (cleanSlug === 'breve-historia' || cleanSlug === 'historia' || cleanSlug.includes('breve-historia')) {
@@ -672,6 +679,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } else if (hash.includes('brian-tracy') || hash.includes('tracy')) {
       targetCat = 'Brian Tracy';
+    } else if (hash.includes('zafon')) {
+      targetCat = 'Carlos Ruiz Zafón';
     } else if (hash.includes('harvard')) {
       targetCat = 'HARVARD LIBROS';
     } else if (hash.includes('dummies')) {
@@ -689,6 +698,9 @@ document.addEventListener('DOMContentLoaded', () => {
         showToast('Colección Robert Greene', 'Explorando las obras sobre poder, estrategia y maestría');
       } else if (targetCat === 'Jacobo Grinberg') {
         showToast('Colección Jacobo Grinberg', 'Explorando la Teoría Sintérgica, Neuroalgoritmos y Chamanismo');
+      } else if (targetCat === 'Carlos Ruiz Zafón') {
+        const zCount = (typeof BOOKS !== 'undefined' && Array.isArray(BOOKS)) ? BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('zaf')) || (b.collection && b.collection.includes('Zaf'))).length : 7;
+        showToast('Colección Carlos Ruiz Zafón', `Explorando las ${zCount} obras de Carlos Ruiz Zafón sobre misterio, Barcelona y El Cementerio de los Libros Olvidados`);
       } else if (targetCat === 'HARVARD LIBROS') {
         const hbrCount = getHarvardBookCount();
         showToast('Colección Harvard Activa', `Explorando los ${hbrCount} títulos de Harvard Business Review`);
@@ -2234,6 +2246,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('brian tracy')) || (b.collection && b.collection.includes('Brian Tracy'))).length;
     const rgCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('robert greene')) || (b.collection && b.collection.includes('Robert Greene'))).length;
     const jgCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('grinberg')) || (b.collection && b.collection.includes('Grinberg'))).length;
+    const zCount = BOOKS.filter(b => (b.author && b.author.toLowerCase().includes('zaf')) || (b.collection && b.collection.includes('Zaf'))).length;
     const dCount = BOOKS.filter(b => b.category === 'PARA DUMMIES' || (b.collection && b.collection.includes('Dummies'))).length;
     const hCount = BOOKS.filter(b => b.category === 'BREVE HISTORIA' || (b.collection && b.collection.includes('Breve Historia'))).length;
     const hbrCount = BOOKS.filter(b => b.category === 'HARVARD LIBROS' || (b.collection && b.collection.includes('Harvard'))).length;
@@ -2244,6 +2257,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const elTracy = document.getElementById('colCountTracy');
     const elGreene = document.getElementById('colCountGreene');
     const elGrinberg = document.getElementById('colCountGrinberg');
+    const elZafon = document.getElementById('colCountZafon');
     const elTeologia = document.getElementById('colCountTeologia');
     const elEmprendedores = document.getElementById('colCountEmprendedores');
     const elAdmin = document.getElementById('colCountAdmin');
@@ -2254,6 +2268,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (elTracy) elTracy.textContent = btCount;
     if (elGreene) elGreene.textContent = rgCount;
     if (elGrinberg) elGrinberg.textContent = jgCount;
+    if (elZafon) elZafon.textContent = zCount;
 
     if (elTeologia) elTeologia.textContent = tCount;
     if (elEmprendedores) elEmprendedores.textContent = eCount;
