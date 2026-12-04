@@ -40978,5 +40978,455 @@
                            "targetAudience":  "Coleccionistas, lectores de grandes sagas literarias y devotos del universo entero de Carlos Ruiz Zafón.",
                            "aiSummary":  "La edición definitiva y total del ciclo \u0027El Cementerio de los Libros Olvidados\u0027 (2.367 pp., Planeta), que reúne las cuatro novelas cumbres de Carlos Ruiz Zafón."
                        }
+    },
+    {
+        "id":  2731,
+        "title":  "Buda: Una biografía",
+        "author":  "Karen Armstrong",
+        "category":  "Espiritualidad \u0026 Filosofía",
+        "subtopic":  "Historia de las Religiones, Budismo, Biografía Filosófica y Despertar Espiritual",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2731_buda-una-biografia-karen-armstrong.pdf",
+        "pages":  229,
+        "year":  2001,
+        "language":  "Español",
+        "description":  "Una biografía magistral y accesible escrita por la reconocida historiadora de las religiones Karen Armstrong. Lejos de los mitos idealizados, reconstruye el contexto histórico, político y espiritual de la India antigua para retratar a Siddhartha Gautama como un ser humano real en busca de sentido frente al sufrimiento, cuyo método práctico de compasión y atención plena transformó el pensamiento universal.",
+        "cover":  "covers/c-2731-buda-una-biografia-karen-armstrong-front.jpg",
+        "downloads":  472,
+        "featured":  true,
+        "collection":  "Colección Clásicos del Pensamiento",
+        "aiAnalysis":  {
+                           "genre":  "Biografía Histórica, Espiritualidad \u0026 Filosofía Oriental",
+                           "vibe":  "Erudito, Humano, Esclarecedor \u0026 Profundo",
+                           "keyConcepts":  [
+                                               "El Contexto Histórico de Siddhartha Gautama en la India",
+                                               "La Renuncia al Palacio y la Búsqueda del Camino Medio",
+                                               "Las Cuatro Nobles Verdades y el Origen del Sufrimiento",
+                                               "La Compasión Activa y el Desapego del Ego",
+                                               "El Nacimiento de la Comunidad Budista (Sangha)"
+                                           ],
+                           "targetAudience":  "Lectores interesados en historia de las religiones, filosofía oriental, meditación y grandes biografías humanas.",
+                           "aiSummary":  "Retrato histórico y espiritual riguroso de Karen Armstrong (229 pp., Debate) sobre la vida real de Buda y la vigencia psicológica de sus enseñanzas."
+                       }
+    },
+    {
+        "id":  2732,
+        "title":  "Creatividad y resolución de problemas (La biblioteca del éxito)",
+        "author":  "Brian Tracy",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Pensamiento Creativo, Toma de Decisiones, Innovación Práctica y Liderazgo",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2732_creatividad-y-resolucion-de-problemas-brian-tracy.pdf",
+        "pages":  102,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Manual práctico de la serie \u0027La biblioteca del éxito\u0027 en el que Brian Tracy demuestra que la creatividad no es un don exclusivo de artistas, sino una habilidad entrenable. Presenta 21 técnicas estructuradas para desbloquear el pensamiento lateral, definir problemas con precisión quirúrgica, generar soluciones rentables en equipo y convertir obstáculos empresariales en ventajas competitivas.",
+        "cover":  "covers/c-2732-creatividad-y-resolucion-de-problemas-brian-tracy-front.jpg",
+        "downloads":  480,
+        "featured":  true,
+        "collection":  "Colección Brian Tracy",
+        "aiAnalysis":  {
+                           "genre":  "Innovación Empresarial, Productividad \u0026 Toma de Decisiones",
+                           "vibe":  "Pragmático, Estimulante, Estructurado \u0026 Resolutivo",
+                           "keyConcepts":  [
+                                               "La Creatividad como Habilidad Sistémica Entrenable",
+                                               "Definición Exacta del Problema Antes de Buscar Soluciones",
+                                               "Tormenta de Ideas de 20 Soluciones (Mindstorming)",
+                                               "Pensamiento Crítico frente a Pensamiento Divergente",
+                                               "Eliminación de Restricciones y Cuellos de Botella"
+                                           ],
+                           "targetAudience":  "Emprendedores, gerentes, líderes de proyecto y profesionales que buscan resolver retos complejos con agilidad.",
+                           "aiSummary":  "Guía concisa de Brian Tracy (102 pp.) con 21 métodos prácticos para estimular la creatividad aplicada y resolver problemas críticos de negocio."
+                       }
+    },
+    {
+        "id":  2733,
+        "title":  "De Pixar al cielo: Mis años con Steve Jobs y cómo reinventamos la industria del cine",
+        "author":  "Lawrence Levy",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Historia Empresarial, Pixar, Steve Jobs, Estrategia Financiera y Cultura Creativa",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2733_de-pixar-al-cielo-lawrence-levy.pdf",
+        "pages":  285,
+        "year":  2016,
+        "language":  "Español",
+        "description":  "Relato en primera persona de Lawrence Levy, el director financiero fichado por Steve Jobs cuando Pixar era un estudio deficitario al borde del cierre. Con transparencia y pulso narrativo, narra cómo transformaron una empresa de tecnología en una potencia cinematográfica mundial: desde la negociación histórica con Disney y la salida a bolsa hasta la construcción de un equilibrio único entre arte y negocio.",
+        "cover":  "covers/c-2733-de-pixar-al-cielo-lawrence-levy-front.jpg",
+        "downloads":  488,
+        "featured":  true,
+        "collection":  "Colección Emprendedores",
+        "aiAnalysis":  {
+                           "genre":  "Memorias Empresariales, Estrategia Corporativa \u0026 Innovación",
+                           "vibe":  "Inspirador, Estratégico, Íntimo \u0026 Revelador",
+                           "keyConcepts":  [
+                                               "El Rescate Financiero de Pixar Junto a Steve Jobs",
+                                               "De Empresa de Hardware a Estudio de Animación Global",
+                                               "La Negociación con Disney y el Éxito de Toy Story",
+                                               "La Salida a Bolsa (IPO) como Palanca Estratégica",
+                                               "El Camino Medio: Equilibrar Creatividad, Negocio y Vida Personal"
+                                           ],
+                           "targetAudience":  "Fundadores, ejecutivos, financieros y admiradores de Pixar y la trayectoria empresarial de Steve Jobs.",
+                           "aiSummary":  "Crónica fascinante de Lawrence Levy (285 pp., Deusto) sobre los años decisivos en los que Pixar reinventó Hollywood bajo el liderazgo de Steve Jobs."
+                       }
+    },
+    {
+        "id":  2734,
+        "title":  "Delegación y supervisión (La biblioteca del éxito)",
+        "author":  "Brian Tracy",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Liderazgo de Equipos, Delegación Efectiva, Gestión de Talento y Productividad",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2734_delegacion-y-supervision-brian-tracy.pdf",
+        "pages":  112,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "En este volumen esencial de \u0027La biblioteca del éxito\u0027, Brian Tracy aborda uno de los mayores cuellos de botella de cualquier líder: intentar hacerlo todo por sí mismo. Ofrece 21 principios probados para elegir a la persona adecuada, definir estándares claros de desempeño, delegar autoridad con responsabilidad, hacer seguimiento sin microgestión y multiplicar el rendimiento colectivo.",
+        "cover":  "covers/c-2734-delegacion-y-supervision-brian-tracy-front.jpg",
+        "downloads":  476,
+        "featured":  true,
+        "collection":  "Colección Brian Tracy",
+        "aiAnalysis":  {
+                           "genre":  "Liderazgo, Gestión de Equipos \u0026 Dirección Operativa",
+                           "vibe":  "Directo, Práctico, Estructurado \u0026 Gerencial",
+                           "keyConcepts":  [
+                                               "Por Qué Delegar Multiplica tu Valor como Líder",
+                                               "Elegir la Tarea Correcta para la Persona Correcta",
+                                               "Claridad Total en Objetivos, Plazos y Estándares",
+                                               "Supervisión Inteligente por Excepción sin Microgestión",
+                                               "Empoderamiento y Desarrollo Profesional del Equipo"
+                                           ],
+                           "targetAudience":  "Gerentes, supervisores, dueños de negocio y líderes que desean escalar resultados a través de su equipo.",
+                           "aiSummary":  "Manual directo de Brian Tracy (112 pp.) con 21 claves para delegar tareas con eficacia y supervisar equipos hacia el alto rendimiento."
+                       }
+    },
+    {
+        "id":  2735,
+        "title":  "El cerebro de Buda: La neurociencia de la felicidad, el amor y la sabiduría",
+        "author":  "Rick Hanson y Richard Mendius",
+        "category":  "Neurociencia \u0026 Mente",
+        "subtopic":  "Neuroplasticidad, Mindfulness, Regulación Emocional y Bienestar Cerebral",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2735_el-cerebro-de-buda-rick-hanson-richard-mendius.pdf",
+        "pages":  201,
+        "year":  2009,
+        "language":  "Español",
+        "description":  "Puente extraordinario entre la neurociencia moderna y la sabiduría contemplativa milenaria. El neuropsicólogo Rick Hanson y el neurólogo Richard Mendius explican cómo funciona el cerebro frente al miedo, el estrés y el apego, y muestran prácticas concretas de atención plena para activar la neuroplasticidad positiva, fortalecer circuitos neuronales de calma y cultivar una felicidad duradera.",
+        "cover":  "covers/c-2735-el-cerebro-de-buda-rick-hanson-front.jpg",
+        "downloads":  486,
+        "featured":  true,
+        "collection":  "Colección Neurociencia y Bienestar",
+        "aiAnalysis":  {
+                           "genre":  "Neurociencia Aplicada, Psicología Contemplativa \u0026 Mindfulness",
+                           "vibe":  "Científico, Cálido, Práctico \u0026 Transformador",
+                           "keyConcepts":  [
+                                               "El Sesgo de Negatividad Evolutivo del Cerebro Humano",
+                                               "Neuroplasticidad Autodirigida: Cómo Cambiar Tu Cerebro",
+                                               "Asimilar lo Bueno para Contrarrestar el Estrés Crónico",
+                                               "Activación del Sistema Nervioso Parasimpático y la Calma",
+                                               "Cultivo Neuronal de la Empatía, la Compasión y la Ecuanimidad"
+                                           ],
+                           "targetAudience":  "Lectores interesados en neurociencia, meditación, psicología positiva y manejo científico del estrés.",
+                           "aiSummary":  "Obra fundamental de Rick Hanson y Richard Mendius (201 pp.) que une biología cerebral y meditación para reconfigurar la mente hacia la serenidad."
+                       }
+    },
+    {
+        "id":  2736,
+        "title":  "El extranjero",
+        "author":  "Albert Camus",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Literatura Universal, Filosofía del Absurdo, Existencialismo y Premio Nobel",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2736_el-extranjero-albert-camus.pdf",
+        "pages":  89,
+        "year":  1942,
+        "language":  "Español",
+        "description":  "Obra cumbre del Premio Nobel de Literatura Albert Camus y piedra angular del pensamiento del siglo XX. A través de Meursault, un hombre indiferente ante las convenciones emocionales de la sociedad en la Argelia colonial, Camus explora la extrañeza del individuo frente a un mundo carente de sentido preestablecido, la sinceridad radical ante la muerte y el absurdo de la condición humana.",
+        "cover":  "covers/c-2736-el-extranjero-albert-camus-front.jpg",
+        "downloads":  496,
+        "featured":  true,
+        "collection":  "Colección Clásicos Universales",
+        "aiAnalysis":  {
+                           "genre":  "Novela Filosófica, Clásico Universal \u0026 Absurdismo",
+                           "vibe":  "Lúcido, Despojado, Inquietante \u0026 Inmortal",
+                           "keyConcepts":  [
+                                               "La Filosofía del Absurdo y la Indiferencia Cósmica",
+                                               "Meursault y el Rechazo a la Hipocresía Emocional",
+                                               "El Sol, el Mar y el Crimen en la Playa de Argel",
+                                               "El Juicio Moral de la Sociedad Frente a la Verdad Individual",
+                                               "La Aceptación Serena del Presente ante la Finitud"
+                                           ],
+                           "targetAudience":  "Amantes de la gran literatura universal, la filosofía existencial y los clásicos imprescindibles.",
+                           "aiSummary":  "Novela inmortal de Albert Camus (89 pp., Alianza) que condensa con prosa cristalina el enfrentamiento del hombre moderno con el absurdo y la libertad."
+                       }
+    },
+    {
+        "id":  2737,
+        "title":  "Gerencia (La biblioteca del éxito)",
+        "author":  "Brian Tracy",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Dirección Empresarial, Gestión Estratégica, Liderazgo Gerencial y Resultados",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2737_gerencia-brian-tracy.pdf",
+        "pages":  108,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Manual ejecutivo de \u0027La biblioteca del éxito\u0027 centrado en las competencias clave que distinguen a un gerente sobresaliente. Brian Tracy sintetiza 21 principios esenciales para planificar con claridad, organizar recursos, contratar talento de alto calibre, motivar mediante el ejemplo, medir indicadores críticos y sostener una cultura de excelencia.",
+        "cover":  "covers/c-2737-gerencia-brian-tracy-front.jpg",
+        "downloads":  482,
+        "featured":  true,
+        "collection":  "Colección Brian Tracy",
+        "aiAnalysis":  {
+                           "genre":  "Dirección General, Management \u0026 Liderazgo Ejecutivo",
+                           "vibe":  "Ejecutivo, Claro, Práctico \u0026 Orientado a Metas",
+                           "keyConcepts":  [
+                                               "Las Siete Responsabilidades Esenciales de Todo Gerente",
+                                               "Planificación Estratégica y Fijación de Objetivos Medibles",
+                                               "Contratación, Integración y Retención del Mejor Talento",
+                                               "Gestión por Resultados y Control de Indicadores Clave",
+                                               "Liderazgo por el Ejemplo y Comunicación Clara"
+                                           ],
+                           "targetAudience":  "Directores, gerentes, jefes de área y emprendedores que dirigen organizaciones o equipos.",
+                           "aiSummary":  "Compendio gerencial de Brian Tracy (108 pp.) con 21 reglas prácticas para dirigir personas, optimizar procesos y alcanzar metas corporativas."
+                       }
+    },
+    {
+        "id":  2738,
+        "title":  "La peste",
+        "author":  "Albert Camus",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Clásico Universal, Solidaridad Humana, Ética Civil y Resistencia",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2738_la-peste-albert-camus.pdf",
+        "pages":  230,
+        "year":  1947,
+        "language":  "Español",
+        "description":  "Novela monumental de Albert Camus ambientada en la ciudad argelina de Orán, sitiada por una epidemia devastadora. A través de la crónica del doctor Bernard Rieux y un puñado de ciudadanos comunes, la obra se erige como una profunda alegoría sobre la dignidad, la rebelión ética contra el sufrimiento colectivo, el deber cotidiano y la solidaridad humana frente a cualquier forma de barbarie.",
+        "cover":  "covers/c-2738-la-peste-albert-camus-front.jpg",
+        "downloads":  490,
+        "featured":  true,
+        "collection":  "Colección Clásicos Universales",
+        "aiAnalysis":  {
+                           "genre":  "Novela Filosófica, Alegoría Histórica \u0026 Clásico Universal",
+                           "vibe":  "Humanista, Sobrio, Conmovedor \u0026 Profundo",
+                           "keyConcepts":  [
+                                               "La Epidemia como Metáfora del Mal y el Totalitarismo",
+                                               "La Ética de la Decencia Cotidiana en el Doctor Rieux",
+                                               "Solidaridad y Compromiso Cívico frente a la Tragedia",
+                                               "El Exilio Interior y la Esperanza en Medio del Encierro",
+                                               "La Responsabilidad Moral de No Rendirse ante lo Inevitable"
+                                           ],
+                           "targetAudience":  "Lectores de literatura clásica, pensadores humanistas y apasionados por las grandes novelas filosóficas.",
+                           "aiSummary":  "Obra maestra de Albert Camus (230 pp.) que exalta la solidaridad, el coraje silencioso y la fraternidad humana en tiempos de crisis extrema."
+                       }
+    },
+    {
+        "id":  2739,
+        "title":  "Leonardo da Vinci: La biografía",
+        "author":  "Walter Isaacson",
+        "category":  "Creatividad \u0026 Diseño",
+        "subtopic":  "Biografía Histórica, Renacimiento, Genio Creativo, Arte y Ciencia",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2739_leonardo-da-vinci-la-biografia-walter-isaacson.pdf",
+        "pages":  869,
+        "year":  2017,
+        "language":  "Español",
+        "description":  "Tras sus célebres biografías de Steve Jobs y Albert Einstein, Walter Isaacson firma el retrato definitivo de Leonardo da Vinci basándose en miles de páginas de sus cuadernos personales. Explora cómo la curiosidad insaciable, la observación obsesiva de la naturaleza y la unión inseparable entre arte, anatomía, ingeniería y ciencia convirtieron a Leonardo en el genio más creativo de la historia.",
+        "cover":  "covers/c-2739-leonardo-da-vinci-la-biografia-walter-isaacson-front.jpg",
+        "downloads":  494,
+        "featured":  true,
+        "collection":  "Colección Clásicos Contemporáneos",
+        "aiAnalysis":  {
+                           "genre":  "Biografía Histórica, Arte, Ciencia \u0026 Creatividad",
+                           "vibe":  "Monumental, Apasionante, Erudito \u0026 Inspirador",
+                           "keyConcepts":  [
+                                               "Los Cuadernos de Notas como Laboratorio del Pensamiento",
+                                               "La Fusión Inseparable de Arte, Ciencia e Ingeniería",
+                                               "La Curiosidad Pura y el Valor de Observar los Detalles",
+                                               "Génesis de la Mona Lisa, La Última Cena y el Hombre de Vitruvio",
+                                               "Lecciones del Genio Renacentista para la Innovación Moderna"
+                                           ],
+                           "targetAudience":  "Amantes de la historia, el arte, la ciencia, el diseño y las grandes biografías de Walter Isaacson.",
+                           "aiSummary":  "Biografía monumental de Walter Isaacson (869 pp., Debate) que desvela los métodos creativos y la mente universal de Leonardo da Vinci."
+                       }
+    },
+    {
+        "id":  2740,
+        "title":  "Los hermanos Karamazov",
+        "author":  "Fiódor Dostoyevski",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Literatura Rusa, Drama Filosófico, Moralidad, Fe y Psicología Profunda",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2740_los-hermanos-karamazov-fiodor-dostoyevski.pdf",
+        "pages":  740,
+        "year":  1880,
+        "language":  "Español",
+        "description":  "La obra cumbre y testamento literario de Fiódor Dostoyevski, considerada una de las mayores novelas jamás escritas. A través del parricidio de Fiódor Karamazov y las vidas opuestas de sus hijos Dmitri, Iván y Aliosha, Dostoyevski orquesta un drama psicológico y filosófico colosal sobre la libertad, la culpa, la duda religiosa, el libre albedrío y la redención.",
+        "cover":  "covers/c-2740-los-hermanos-karamazov-fiodor-dostoyevski-front.jpg",
+        "downloads":  495,
+        "featured":  true,
+        "collection":  "Colección Clásicos Universales",
+        "aiAnalysis":  {
+                           "genre":  "Novela Filosófica, Literatura Rusa Clásica \u0026 Drama Psicológico",
+                           "vibe":  "Colosal, Apasionado, Abismal \u0026 Trascendente",
+                           "keyConcepts":  [
+                                               "El Poema del Gran Inquisidor: Libertad frente a Seguridad",
+                                               "Los Tres Arquetipos: Pasión (Dmitri), Razón (Iván) y Fe (Aliosha)",
+                                               "La Culpa Colectiva y la Responsabilidad Moral",
+                                               "El Problema del Mal y el Sufrimiento Inocente",
+                                               "La Fuerza Redentora del Amor y el Perdón"
+                                           ],
+                           "targetAudience":  "Lectores de literatura universal, estudiosos de la psicología humana y apasionados por la gran novela rusa.",
+                           "aiSummary":  "La novela total de Fiódor Dostoyevski (740 pp., Edaf), una cima insuperable de la literatura mundial sobre los dilemas eternos del alma humana."
+                       }
+    },
+    {
+        "id":  2741,
+        "title":  "McDonald\u0027s: La historia detrás del éxito (Grinding It Out)",
+        "author":  "Ray Kroc",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Emprendimiento, Franquicias, Escalamiento Empresarial y Perseverancia",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2741_mcdonalds-ray-kroc.pdf",
+        "pages":  221,
+        "year":  1977,
+        "language":  "Español",
+        "description":  "Autobiografía legendaria de Ray Kroc, el vendedor de batidoras que a los 52 años descubrió el pequeño restaurante de los hermanos McDonald en California y lo convirtió en el imperio de franquicias más influyente del mundo. Una lección cruda y fascinante sobre perseverancia tardía, estandarización de procesos, control de calidad obsesivo y visión inmobiliaria y comercial.",
+        "cover":  "covers/c-2741-mcdonalds-ray-kroc-front.jpg",
+        "downloads":  486,
+        "featured":  true,
+        "collection":  "Colección Emprendedores",
+        "aiAnalysis":  {
+                           "genre":  "Autobiografía Empresarial, Franquicias \u0026 Emprendimiento",
+                           "vibe":  "Ambicioso, Crudo, Enérgico \u0026 Pionero",
+                           "keyConcepts":  [
+                                               "Emprender y Triunfar Después de los Cincuenta Años",
+                                               "Calidad, Servicio, Limpieza y Valor (QSC\u0026V) como Sistema",
+                                               "El Modelo de Franquicias Basado en el Éxito del Franquiciado",
+                                               "La Estandarización y Velocidad Operativa en Masa",
+                                               "Perseverancia Implacable frente al Rechazo y la Deuda"
+                                           ],
+                           "targetAudience":  "Emprendedores, restauradores, inversionistas y entusiastas de historias reales de construcción de imperios.",
+                           "aiSummary":  "Clásico imprescindible del emprendimiento escrito por Ray Kroc (221 pp.) que revela cómo escaló una idea local hasta transformar la industria global."
+                       }
+    },
+    {
+        "id":  2742,
+        "title":  "Memorias del subsuelo",
+        "author":  "Fiódor Dostoyevski",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Literatura Rusa, Existencialismo, Psicología del Inconsciente y Libre Albedrío",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2742_memorias-del-subsuelo-fiodor-dostoyevski.pdf",
+        "pages":  129,
+        "year":  1864,
+        "language":  "Español",
+        "description":  "Considerada por muchos críticos como la primera gran obra existencialista de la historia. A través del monólogo febril e implacable de un exfuncionario retirado y aislado en San Petersburgo, Dostoyevski disecciona la contradicción humana, el resentimiento, la alienación moderna y la defensa feroz del libre albedrío incluso contra la propia conveniencia racional.",
+        "cover":  "covers/c-2742-memorias-del-subsuelo-fiodor-dostoyevski-front.jpg",
+        "downloads":  484,
+        "featured":  true,
+        "collection":  "Colección Clásicos Universales",
+        "aiAnalysis":  {
+                           "genre":  "Novela Psicológica, Precursor Existencialista \u0026 Literatura Rusa",
+                           "vibe":  "Intenso, Introspectivo, Crudo \u0026 Profético",
+                           "keyConcepts":  [
+                                               "La Rebelión contra el Racionalismo Utilitarista (\u0027Dos más dos son cuatro\u0027)",
+                                               "La Paradoja del Libre Albedrío y la Autodestrucción",
+                                               "La Hiperconciencia como Enfermedad y Parálisis",
+                                               "Alienación Urbana y Resentimiento Social en San Petersburgo",
+                                               "Anticipación Literaria del Existencialismo y el Psicoanálisis"
+                                           ],
+                           "targetAudience":  "Lectores de filosofía, psicología profunda y clásicos esenciales de la literatura rusa.",
+                           "aiSummary":  "Obra maestra breve e incisiva de Fiódor Dostoyevski (129 pp., Losada) que anticipó toda la psicología moderna y el pensamiento existencialista."
+                       }
+    },
+    {
+        "id":  2743,
+        "title":  "Noches blancas (Edición Ilustrada)",
+        "author":  "Fiódor Dostoyevski",
+        "category":  "Ficción \u0026 Literatura",
+        "subtopic":  "Literatura Rusa, Romance Lírico, Soledad Urbana y San Petersburgo",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2743_noches-blancas-fiodor-dostoyevski.pdf",
+        "pages":  102,
+        "year":  1848,
+        "language":  "Español",
+        "description":  "Una de las joyas más poéticas, tiernas y conmovedoras de la juventud de Fiódor Dostoyevski, enriquecida con hermosas ilustraciones. Durante cuatro luminosas \u0027noches blancas\u0027 de verano en San Petersburgo, un joven soñador solitario conoce a Nástenka junto a un canal. Cuatro conversaciones nocturnas sobre la esperanza, la amistad y el amor no correspondido que quedan grabadas para siempre.",
+        "cover":  "covers/c-2743-noches-blancas-fiodor-dostoyevski-front.jpg",
+        "downloads":  492,
+        "featured":  true,
+        "collection":  "Colección Clásicos Universales",
+        "aiAnalysis":  {
+                           "genre":  "Novela Romántica Clásica, Literatura Rusa \u0026 Relato Lírico",
+                           "vibe":  "Melancólico, Poético, Íntimo \u0026 Luminoso",
+                           "keyConcepts":  [
+                                               "La Psicología del Soñador Frente a la Vida Real",
+                                               "Cuatro Noches de Confesiones bajo el Cielo de San Petersburgo",
+                                               "La Fragilidad del Primer Amor y la Generosidad en la Despedida",
+                                               "El Consuelo de un Instante Auténtico de Felicidad",
+                                               "La Belleza Visual de las Ilustraciones de Nicolai Troshinski"
+                                           ],
+                           "targetAudience":  "Amantes de las historias románticas clásicas, las ediciones ilustradas y la puerta de entrada ideal a Dostoyevski.",
+                           "aiSummary":  "Delicada obra maestra temprana de Dostoyevski (102 pp., Nórdica) que retrata con lirismo inolvidable la soledad, el sueño y la nobleza del amor."
+                       }
+    },
+    {
+        "id":  2744,
+        "title":  "Steve Jobs: Lecciones de liderazgo (Edición PDF)",
+        "author":  "Walter Isaacson",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Liderazgo Visionario, Innovación Tecnológica, Diseño y Estrategia Apple",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2744_steve-jobs-lecciones-de-liderazgo-walter-isaacson.pdf",
+        "pages":  37,
+        "year":  2012,
+        "language":  "Español",
+        "description":  "Síntesis magistral y directa de Walter Isaacson que destila las 14 lecciones fundamentales de liderazgo que guiaron a Steve Jobs al frente de Apple y Pixar. Desde el arte de simplificar hasta el extremo, asumir responsabilidad de principio a fin y rodearse únicamente de jugadores de primera categoría, hasta el famoso campo de distorsión de la realidad.",
+        "cover":  "covers/c-2744-steve-jobs-lecciones-de-liderazgo-walter-isaacson-front.jpg",
+        "downloads":  485,
+        "featured":  true,
+        "collection":  "Colección Emprendedores",
+        "aiAnalysis":  {
+                           "genre":  "Liderazgo Empresarial, Innovación \u0026 Estrategia Tecnológica",
+                           "vibe":  "Visionario, Directo, Exigente \u0026 Inspirador",
+                           "keyConcepts":  [
+                                               "Enfocar es Decir No a Cien Buenas Ideas",
+                                               "Simplificar hasta Llegar a la Esencia del Producto",
+                                               "Control Integral de Extremo a Extremo (Hardware + Software)",
+                                               "Unir las Humanidades con la Tecnología",
+                                               "Rodearse Exclusivamente de Talento Sobresaliente (Jugadores A)"
+                                           ],
+                           "targetAudience":  "Emprendedores, diseñadores de producto, líderes tecnológicos y lectores que buscan la esencia práctica del método Jobs.",
+                           "aiSummary":  "Ensayo ejecutivo en PDF de Walter Isaacson (37 pp., Endebate) que condensa los principios estratégicos y de diseño que revolucionaron la industria moderna."
+                       }
+    },
+    {
+        "id":  2745,
+        "title":  "Éxito en las ventas (La biblioteca del éxito)",
+        "author":  "Brian Tracy",
+        "category":  "Emprendimiento \u0026 Negocios",
+        "subtopic":  "Psicología de Ventas, Prospección, Cierre Comercial y Fidelización",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2745_exito-en-las-ventas-brian-tracy.pdf",
+        "pages":  112,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Manual práctico de \u0027La biblioteca del éxito\u0027 en el que Brian Tracy comparte las 21 estrategias más rentables para duplicar y triplicar tus ingresos comerciales. Aborda la psicología del comprador moderno, la prospección diaria disciplinada, la detección de necesidades reales, el manejo elegante de objeciones y técnicas decisivas de cierre.",
+        "cover":  "covers/c-2745-exito-en-las-ventas-brian-tracy-front.jpg",
+        "downloads":  488,
+        "featured":  true,
+        "collection":  "Colección Brian Tracy",
+        "aiAnalysis":  {
+                           "genre":  "Ventas Consultivas, Persuasión Comercial \u0026 Alto Rendimiento",
+                           "vibe":  "Enérgico, Comercial, Práctico \u0026 Probado",
+                           "keyConcepts":  [
+                                               "La Psicología de la Venta y la Confianza del Comprador",
+                                               "Prospección Inteligente y Calificación de Clientes Ideales",
+                                               "Vender Beneficios y Soluciones en Lugar de Características",
+                                               "Superar las Seis Objeciones Más Frecuentes sin Presión",
+                                               "Tácticas de Cierre Natural y Generación de Referidos"
+                                           ],
+                           "targetAudience":  "Asesores comerciales, ejecutivos de cuenta, emprendedores y profesionales de ventas que buscan resultados medibles.",
+                           "aiSummary":  "Guía táctica de Brian Tracy (112 pp.) con 21 principios probados en campo para dominar todo el ciclo comercial y cerrar más operaciones."
+                       }
     }
 ]
