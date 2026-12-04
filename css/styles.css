@@ -2014,20 +2014,6 @@ body {
     max-width: 100%;
     box-sizing: border-box;
   }
-  .social-follow-card {
-    padding: 0.65rem 0.85rem;
-  }
-  .social-card-info {
-    min-width: 0;
-    flex: 1;
-  }
-  .social-card-title,
-  .social-card-sub {
-    display: block;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
 }
 
 .modal-content {
@@ -2411,6 +2397,7 @@ body {
   text-align: left;
   flex: 1;
   min-width: 0;
+  overflow: hidden;
 }
 
 .social-card-title {
@@ -2420,6 +2407,9 @@ body {
   color: var(--text-main);
   text-decoration: none;
   line-height: 1.3;
+  max-width: 100%;
+  width: 100%;
+  overflow-wrap: break-word;
 }
 
 .social-card-sub {
@@ -2428,6 +2418,9 @@ body {
   text-decoration: none;
   line-height: 1.3;
   margin-top: 2px;
+  max-width: 100%;
+  width: 100%;
+  overflow-wrap: break-word;
 }
 
 .social-card-action {
@@ -2446,12 +2439,53 @@ body {
   gap: 0.3rem;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  white-space: nowrap;
   transition: var(--transition);
 }
 
 .social-follow-card:hover .social-card-pill {
   background: rgba(182, 106, 255, 0.15);
   transform: translateX(2px);
+}
+
+@media (max-width: 600px) {
+  .social-follow-card {
+    padding: 0.65rem 0.75rem;
+    gap: 0.65rem;
+  }
+  .social-card-icon-box {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+    border-radius: 9px;
+  }
+  .social-card-title {
+    font-size: 0.86rem;
+    line-height: 1.25;
+    white-space: normal;
+  }
+  .social-card-sub {
+    font-size: 0.72rem;
+    line-height: 1.25;
+    white-space: normal;
+  }
+  .social-card-pill {
+    font-size: 0.66rem;
+    padding: 0.28rem 0.58rem;
+    letter-spacing: 0.3px;
+  }
+}
+
+@media (max-width: 360px) {
+  .social-follow-card {
+    flex-wrap: wrap;
+  }
+  .social-card-action {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0.25rem;
+  }
 }
 
 /* Modal Section Divider */
