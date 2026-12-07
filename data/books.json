@@ -41698,5 +41698,185 @@
                            "targetAudience":  "Amantes de la poesía clásica, estudiantes de literatura y seguidores de la obra integral de Poe.",
                            "aiSummary":  "Edición poética selecta de Edgar Allan Poe (46 pp., PUCP) que concentra sus versos más célebres sobre el amor, la pérdida y la sombra."
                        }
+    },
+    {
+        "id":  2755,
+        "title":  "Cómo hacer que te pasen cosas buenas: Entiende tu cerebro, gestiona tus emociones, mejora tu vida",
+        "author":  "Marian Rojas Estapé",
+        "category":  "Psicología \u0026 Mente",
+        "subtopic":  "Neurociencia Emocional, Cortisol, Gestión del Estrés y Felicidad",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2755_como-hacer-que-te-pasen-cosas-buenas-marian-rojas-estape.pdf",
+        "pages":  237,
+        "year":  2018,
+        "language":  "Español",
+        "description":  "Bestseller internacional de la psiquiatra Marian Rojas Estapé. Explica de forma clara y científica cómo funcionan nuestras emociones, el cortisol y la atención, y ofrece herramientas prácticas para gestionar el pasado, vencer la ansiedad anticipatoria, educar la mente en positivo y entrenar la capacidad de disfrutar el presente.",
+        "cover":  "covers/c-2755-como-hacer-que-te-pasen-cosas-buenas-front.jpg",
+        "downloads":  498,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Psicología Práctica, Neurociencia \u0026 Bienestar Emocional",
+                           "vibe":  "Cercano, Científico, Luminoso \u0026 Transformador",
+                           "keyConcepts":  [
+                                               "El Efecto del Cortisol y la Intoxicación por Estrés Crónico",
+                                               "El Sistema Reticular Activador Ascendente (SRAA) y la Atención",
+                                               "Gestión de las Heridas del Pasado y Miedo al Futuro",
+                                               "La Voz Interior y el Poder de la Actitud en la Salud Física",
+                                               "Cómo Educar la Mente para Atraer Oportunidades Reales"
+                                           ],
+                           "targetAudience":  "Lectores que buscan comprender su cerebro, reducir la ansiedad y mejorar su bienestar emocional con base médica.",
+                           "aiSummary":  "Guía práctica de la Dra. Marian Rojas Estapé (237 pp., Espasa) que une psiquiatría, neurociencia y psicología aplicada para vivir con serenidad."
+                       }
+    },
+    {
+        "id":  2756,
+        "title":  "Cómo mandar a la mierda de forma educada",
+        "author":  "Alba Cardalda",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Límites Saludables, Asertividad, Autoestima y Relaciones Sanas",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2756_como-mandar-a-la-mierda-de-forma-educada-alba-cardalda.pdf",
+        "pages":  187,
+        "year":  2023,
+        "language":  "Español",
+        "description":  "Manual directo y liberador de la psicoterapeuta Alba Cardalda sobre el arte indispensable de decir \u0027no\u0027 sin culpa. Enseña a identificar manipulaciones sutiles, superar el miedo al rechazo, establecer límites firmes con respeto y proteger nuestra paz mental frente a personas y dinámicas tóxicas.",
+        "cover":  "covers/c-2756-como-mandar-a-la-mierda-de-forma-educada-front.jpg",
+        "downloads":  492,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Asertividad, Psicología Práctica \u0026 Límites Personales",
+                           "vibe":  "Directo, Divertido, Empoderador \u0026 Práctico",
+                           "keyConcepts":  [
+                                               "Por Qué Decir No Es un Acto de Respeto Mutuo",
+                                               "Vencer la Culpa y el Síndrome de Agradar a Todos",
+                                               "Técnicas de Comunicación Asertiva en Familia, Pareja y Trabajo",
+                                               "Detectar Manipulaciones Emocionales y Chantaje Sutil",
+                                               "Guiones Prácticos para Poner Límites con Elegancia"
+                                           ],
+                           "targetAudience":  "Personas que sienten que ceden demasiado, les cuesta poner límites o buscan relaciones más honestas.",
+                           "aiSummary":  "Guía asertiva de Alba Cardalda (187 pp., Vergara) con ejemplos claros para defender tu tiempo, energía y dignidad sin perder la educación."
+                       }
+    },
+    {
+        "id":  2757,
+        "title":  "El arte de no amargarse la vida: Las claves del cambio psicológico y la transformación personal",
+        "author":  "Rafael Santandreu",
+        "category":  "Psicología \u0026 Mente",
+        "subtopic":  "Psicología Cognitiva, Terapia Racional Emotiva, Fortaleza y Alegría",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2757_el-arte-de-no-amargarse-la-vida-rafael-santandreu.pdf",
+        "pages":  247,
+        "year":  2011,
+        "language":  "Español",
+        "description":  "Clásico de la psicología cognitiva contemporánea en español escrito por Rafael Santandreu. Basado en la Terapia Racional Emotiva Conductual de Albert Ellis, demuestra cómo las creencias irracionales y la \u0027terribilitis\u0027 fabrican nuestro malestar, y enseña a desmontarlas para conquistar una mente serena y fuerte.",
+        "cover":  "covers/c-2757-el-arte-de-no-amargarse-la-vida-front.jpg",
+        "downloads":  490,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Psicología Cognitiva, Autoayuda Clínica \u0026 Bienestar",
+                           "vibe":  "Optimista, Práctico, Claro \u0026 Terapéutico",
+                           "keyConcepts":  [
+                                               "Eliminar la \u0027Terribilitis\u0027: No Necesitas Todo para Ser Feliz",
+                                               "El Diálogo Interno Racional frente a las Exigencias Absolutistas",
+                                               "Superar Miedos, Obsesiones y Depresión desde el Pensamiento",
+                                               "Renunciar a Quejarse y Aceptar lo Incontrolable",
+                                               "Entrenar la Fortaleza Emocional Día a Día"
+                                           ],
+                           "targetAudience":  "Lectores que desean herramientas cognitivas comprobadas para dejar de sufrir por preocupaciones cotidianas.",
+                           "aiSummary":  "Obra fundamental de Rafael Santandreu (247 pp.) con casos reales y ejercicios prácticos de psicología cognitiva para vivir con ligereza."
+                       }
+    },
+    {
+        "id":  2758,
+        "title":  "El sutil arte de que (casi todo) te importe una mierda (Edición PDF)",
+        "author":  "Mark Manson",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Filosofía Práctica, Valores Reales, Prioridades y Aceptación",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2758_el-sutil-arte-de-que-casi-todo-te-importe-una-mierda-mark-manson.pdf",
+        "pages":  182,
+        "year":  2016,
+        "language":  "Español",
+        "description":  "Fenómeno editorial mundial de Mark Manson que desafía el positivismo tóxico. En lugar de prometer una felicidad artificial, propone elegir con extrema precisión qué valores merecen nuestra energía, aceptar las limitaciones humanas y asumir responsabilidad radical por nuestra vida.",
+        "cover":  "covers/c-2758-el-sutil-arte-mark-manson-front.jpg",
+        "downloads":  495,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Desarrollo Personal Disruptivo, Filosofía Práctica \u0026 Ensayo",
+                           "vibe":  "Irreverente, Honesto, Crudo \u0026 Liberador",
+                           "keyConcepts":  [
+                                               "La Ley de la Retroalimentación del Infierno y la Aceptación",
+                                               "Elegir Bien Tus Batallas y Valores Fundamentales",
+                                               "La Diferencia Entre Culpa y Responsabilidad Personal",
+                                               "El Valor del Fracaso y la Duda Constructiva",
+                                               "Memento Mori: La Conciencia de la Finitud como Brújula"
+                                           ],
+                           "targetAudience":  "Lectores cansados de clichés motivacionales que buscan una filosofía honesta y realista de vida.",
+                           "aiSummary":  "Bestseller global de Mark Manson (182 pp.) que invita a soltar lo trivial para enfocarse únicamente en lo que verdaderamente importa."
+                       }
+    },
+    {
+        "id":  2759,
+        "title":  "Encuentra tu persona vitamina (Edición PDF)",
+        "author":  "Marian Rojas Estapé",
+        "category":  "Psicología \u0026 Mente",
+        "subtopic":  "Apego, Oxitocina, Relaciones Saludables y Vínculos Emocionales",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2759_encuentra-tu-persona-vitamina-marian-rojas-estape.pdf",
+        "pages":  301,
+        "year":  2021,
+        "language":  "Español",
+        "description":  "Tras el éxito de \u0027Cómo hacer que te pasen cosas buenas\u0027, la Dra. Marian Rojas Estapé explora el poder transformador de los vínculos humanos, la oxitocina y la teoría del apego. Ayuda a comprender cómo nos relacionamos en familia, pareja y trabajo, cómo sanar heridas afectivas y cómo reconocer y convertirnos en \u0027personas vitamina\u0027.",
+        "cover":  "covers/c-2759-encuentra-tu-persona-vitamina-marian-rojas-estape-front.jpg",
+        "downloads":  499,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Psicología Relacional, Apego \u0026 Neurobiología Afectiva",
+                           "vibe":  "Empático, Revelador, Cálido \u0026 Científico",
+                           "keyConcepts":  [
+                                               "La Hormona de la Conexión: El Rol de la Oxitocina",
+                                               "Estilos de Apego Infantil y su Huella en la Vida Adulta",
+                                               "Cómo Reconocer Personas Tóxicas frente a Personas Vitamina",
+                                               "Construir Relaciones de Pareja y Amistad Saludables",
+                                               "Sanar Heridas Emocionales para Amar con Madurez"
+                                           ],
+                           "targetAudience":  "Personas interesadas en entender el amor, el apego, las relaciones sanas y el bienestar afectivo.",
+                           "aiSummary":  "Edición en PDF de la obra de Marian Rojas Estapé (301 pp., Espasa) sobre la ciencia del apego y la importancia vital de rodearnos de vínculos sanos."
+                       }
+    },
+    {
+        "id":  2760,
+        "title":  "Resetea tu mente: Descubre de lo que eres capaz",
+        "author":  "Mario Alonso Puig",
+        "category":  "Neurociencia \u0026 Mente",
+        "subtopic":  "Neuroplasticidad, Mentalidad de Crecimiento, Liderazgo Interior y Cambio",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2760_resetea-tu-mente-mario-alonso-puig.pdf",
+        "pages":  202,
+        "year":  2021,
+        "language":  "Español",
+        "description":  "El médico y conferenciante Dr. Mario Alonso Puig muestra cómo el cerebro conserva durante toda la vida la capacidad de reinventarse mediante la neuroplasticidad. Con ejemplos inspiradores y base médica, enseña a desactivar creencias limitantes, gestionar el miedo y despertar nuestro potencial dormido.",
+        "cover":  "covers/c-2760-resetea-tu-mente-mario-alonso-puig-front.jpg",
+        "downloads":  494,
+        "featured":  true,
+        "collection":  "Colección Neurociencia y Bienestar",
+        "aiAnalysis":  {
+                           "genre":  "Neurociencia Aplicada, Liderazgo Personal \u0026 Superación",
+                           "vibe":  "Inspirador, Riguroso, Humano \u0026 Motivador",
+                           "keyConcepts":  [
+                                               "Neuroplasticidad: El Cerebro Cambia cuando Cambia la Mirada",
+                                               "Superar el Piloto Automático y los Sesgos Limitantes",
+                                               "La Relación Entre Mente, Emoción y Sistema Inmunológico",
+                                               "Atención Plena y Silencio Interior para Tomar Mejores Decisiones",
+                                               "Despertar el Potencial Latente ante la Incertidumbre"
+                                           ],
+                           "targetAudience":  "Lectores que buscan herramientas científicas e inspiradoras para reinventarse y superar bloqueos mentales.",
+                           "aiSummary":  "Obra práctica del Dr. Mario Alonso Puig (202 pp., Espasa) que combina medicina y psicología para reconfigurar la mente hacia la plenitud."
+                       }
     }
 ]
