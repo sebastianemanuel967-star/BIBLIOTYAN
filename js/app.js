@@ -1824,7 +1824,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const ext = filePath.toLowerCase().includes('.mp3') ? 'mp3' : 'm4a';
         const link = document.createElement('a');
         link.href = filePath;
-        link.download = `${book.title}${trackSuffix}.${ext}`;
+        link.download = `${book.title}${trackSuffix} - bibliotyan.${ext}`;
         if (filePath.startsWith('http')) {
           link.target = '_blank';
           link.rel = 'noopener noreferrer';
@@ -1867,7 +1867,7 @@ document.addEventListener('DOMContentLoaded', () => {
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
       }
-      link.download = `${book.title} - ${book.author}.${ext}`;
+      link.download = `${book.title} - ${book.author} - bibliotyan.${ext}`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
