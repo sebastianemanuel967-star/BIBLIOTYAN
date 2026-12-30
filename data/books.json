@@ -42082,5 +42082,324 @@
                            "targetAudience":  "Pintores, diseñadores gráficos, ilustradores y estudiantes de arte.",
                            "aiSummary":  "Manual clásico de José María Parramón (101 pp.) sobre los fundamentos y aplicaciones prácticas del color."
                        }
+    },
+    {
+        "id":  2768,
+        "title":  "Arquitectura: Forma, Espacio y Orden",
+        "author":  "Francis D. K. Ching",
+        "category":  "Creatividad \u0026 Diseño",
+        "subtopic":  "Teoría de la Arquitectura, Composición Espacial, Proporción y Geometría",
+        "format":  "pdf",
+        "pdf":  "https://raw.githubusercontent.com/sebastianemanuel967-star/BIBLIOTYAN/large-pdfs/pdfs/b2768_arquitectura-forma-espacio-y-orden-francis-ching.pdf",
+        "pages":  414,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Obra fundamental de referencia mundial en arquitectura escrita e ilustrada por Francis D. K. Ching. Analiza mediante dibujos magistrales los elementos primarios de la forma, el espacio arquitectónico, la circulación, la proporción, la escala y los principios ordenadores del diseño.",
+        "cover":  "covers/c-2768-arquitectura-forma-espacio-y-orden-front.jpg",
+        "downloads":  496,
+        "featured":  true,
+        "collection":  "Colección Creatividad e Innovación",
+        "aiAnalysis":  {
+                           "genre":  "Arquitectura, Diseño Espacial \u0026 Teoría Gráfica",
+                           "vibe":  "Magistral, Clásico, Visual \u0026 Estructurado",
+                           "keyConcepts":  [
+                                               "Elementos Primarios: Punto, Línea, Plano y Volumen",
+                                               "Forma y Espacio en la Composición Arquitectónica",
+                                               "Circulación y Recorrido Espacial",
+                                               "Proporción Áurea, Escala y Principios Ordenadores"
+                                           ],
+                           "targetAudience":  "Arquitectos, diseñadores espaciales y estudiantes de arquitectura.",
+                           "aiSummary":  "Biblia clásica de la arquitectura de Francis D. K. Ching (414 pp., GG)."
+                       }
+    },
+    {
+        "id":  2769,
+        "title":  "Carpe Diem: Aprovecha el Presente",
+        "author":  "Hombres Peligrosos",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Estoicismo Práctico, Presencia, Acción Decisiva y Disciplina",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2769_carpe-diem-aprovecha-el-presente-hombres-peligrosos.pdf",
+        "pages":  133,
+        "year":  2024,
+        "language":  "Español",
+        "description":  "Reflexión directa y contundente sobre la urgencia de vivir en el presente sin postergar tus metas ni tu propósito. Combina principios estoicos con hábitos de acción inmediata para vencer la indecisión y aprovechar cada jornada con intensidad.",
+        "cover":  "covers/c-2769-carpe-diem-aprovecha-el-presente-front.jpg",
+        "downloads":  482,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Desarrollo Personal, Estoicismo \u0026 Acción",
+                           "vibe":  "Intenso, Directo, Estoico \u0026 Motivador",
+                           "keyConcepts":  [
+                                               "Urgencia del Presente frente a la Procrastinación",
+                                               "Enfoque en lo Controlable",
+                                               "Disciplina Diaria y Acción Inmediata",
+                                               "Mentalidad de Propósito"
+                                           ],
+                           "targetAudience":  "Lectores que buscan impulso práctico, disciplina y filosofía estoica aplicada.",
+                           "aiSummary":  "Guía práctica de 133 páginas centrada en aprovechar el presente con determinación."
+                       }
+    },
+    {
+        "id":  2770,
+        "title":  "Cómo ser un Hombre Alfa",
+        "author":  "Hombres Peligrosos",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Confianza Masculina, Lenguaje Corporal, Liderazgo y Habilidades Sociales",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2770_como-ser-un-hombre-alfa-hombres-peligrosos.pdf",
+        "pages":  184,
+        "year":  2024,
+        "language":  "Español",
+        "description":  "Manual práctico enfocado en el desarrollo de la seguridad personal, la postura, la comunicación asertiva, el liderazgo social y la construcción de una mentalidad sólida e independiente.",
+        "cover":  "covers/c-2770-como-ser-un-hombre-alfa-front.jpg",
+        "downloads":  480,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Desarrollo Personal, Carisma \u0026 Habilidades Sociales",
+                           "vibe":  "Directo, Seguro, Práctico \u0026 Asertivo",
+                           "keyConcepts":  [
+                                               "Seguridad Interior y Lenguaje Corporal",
+                                               "Comunicación Asertiva y Presencia",
+                                               "Independencia Emocional y Propósito",
+                                               "Liderazgo y Cuidado Personal"
+                                           ],
+                           "targetAudience":  "Hombres interesados en fortalecer su confianza, presencia y habilidades sociales.",
+                           "aiSummary":  "Guía de 184 páginas sobre confianza, carisma y liderazgo personal."
+                       }
+    },
+    {
+        "id":  2771,
+        "title":  "Diccionario Visual de Arquitectura",
+        "author":  "Francis D. K. Ching",
+        "category":  "Creatividad \u0026 Diseño",
+        "subtopic":  "Terminología Arquitectónica, Construcción, Estilos e Ilustración Técnica",
+        "format":  "pdf",
+        "pdf":  "https://raw.githubusercontent.com/sebastianemanuel967-star/BIBLIOTYAN/large-pdfs/pdfs/b2771_diccionario-visual-de-arquitectura-francis-ching.pdf",
+        "pages":  362,
+        "year":  2015,
+        "language":  "Español",
+        "description":  "Diccionario enciclopédico ilustrado a mano por Francis D. K. Ching que define visualmente miles de términos técnicos de arquitectura, construcción, estructuras, historia del arte y diseño urbano.",
+        "cover":  "covers/c-2771-diccionario-visual-arquitectura-ching-front.jpg",
+        "downloads":  492,
+        "featured":  true,
+        "collection":  "Colección Creatividad e Innovación",
+        "aiAnalysis":  {
+                           "genre":  "Arquitectura, Referencia Técnica \u0026 Ilustración",
+                           "vibe":  "Enciclopédico, Preciso, Visual \u0026 Indispensable",
+                           "keyConcepts":  [
+                                               "Vocabulario Técnico Ilustrado de la A a la Z",
+                                               "Elementos Constructivos y Estructurales",
+                                               "Órdenes Clásicos y Estilos Históricos",
+                                               "Detalles de Carpintería, Cubiertas y Cimentación"
+                                           ],
+                           "targetAudience":  "Arquitectos, ingenieros civiles, diseñadores y estudiantes.",
+                           "aiSummary":  "Obra de consulta indispensable de Francis D. K. Ching (362 pp., GG)."
+                       }
+    },
+    {
+        "id":  2772,
+        "title":  "El Camino del Hombre Superior (Edición PDF)",
+        "author":  "David Deida",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Propósito Masculino, Polaridad, Relaciones Conscientes y Espiritualidad",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2772_el-camino-del-hombre-superior-david-deida.pdf",
+        "pages":  180,
+        "year":  1997,
+        "language":  "Español",
+        "description":  "Clásico contemporáneo de David Deida sobre propósito de vida, integridad, presencia y polaridad en las relaciones. Ofrece 51 prácticas y reflexiones para vivir sin miedo, honrar tu misión y amar con plenitud.",
+        "cover":  "covers/c-2772-el-camino-del-hombre-superior-david-deida-front.jpg",
+        "downloads":  495,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Espiritualidad Práctica, Relaciones \u0026 Propósito",
+                           "vibe":  "Profundo, Directo, Consciente \u0026 Transformador",
+                           "keyConcepts":  [
+                                               "Vivir al Borde de Tu Propio Límite",
+                                               "El Propósito por Encima de la Comodidad",
+                                               "Presencia Inquebrantable ante la Tormenta Emocional",
+                                               "Polaridad y Autenticidad en la Pareja"
+                                           ],
+                           "targetAudience":  "Lectores interesados en propósito vital, relaciones conscientes y desarrollo masculino.",
+                           "aiSummary":  "Edición en PDF del clásico de David Deida (180 pp., Gaia Ediciones)."
+                       }
+    },
+    {
+        "id":  2773,
+        "title":  "Irrompible: Rendirse no es una opción",
+        "author":  "Hombres Peligrosos",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Resiliencia Extrema, Fortaleza Mental, Superación y Disciplina",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2773_irrompible-rendirse-no-es-una-opcion-hombres-peligrosos.pdf",
+        "pages":  167,
+        "year":  2024,
+        "language":  "Español",
+        "description":  "Tratado práctico sobre fortaleza psicológica y resistencia ante la adversidad. Enseña a transformar el dolor, los fracasos y las crisis en carácter inquebrantable y determinación.",
+        "cover":  "covers/c-2773-irrompible-rendirse-no-es-una-opcion-front.jpg",
+        "downloads":  485,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Fortaleza Mental, Resiliencia \u0026 Superación",
+                           "vibe":  "Férreo, Motivador, Crudo \u0026 Determinado",
+                           "keyConcepts":  [
+                                               "Transmutar la Adversidad en Fuerza Interior",
+                                               "Control Emocional bajo Presión",
+                                               "Mentalidad de No Rendirse Jamás",
+                                               "Hábitos de Resistencia Física y Mental"
+                                           ],
+                           "targetAudience":  "Personas atravesando retos difíciles que buscan fortalecer su carácter.",
+                           "aiSummary":  "Manual de resiliencia y fortaleza mental (167 pp.)."
+                       }
+    },
+    {
+        "id":  2774,
+        "title":  "Legado: Lecciones de hombres poderosos",
+        "author":  "Hombres Peligrosos",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Liderazgo Histórico, Poder, Estrategia, Respeto y Carácter",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2774_legado-lecciones-de-hombres-poderosos-hombres-peligrosos.pdf",
+        "pages":  286,
+        "year":  2024,
+        "language":  "Español",
+        "description":  "Recopilación de principios de estrategia, liderazgo, templanza y autoridad inspirados en grandes figuras históricas, orientados a construir respeto genuino y un legado duradero.",
+        "cover":  "covers/c-2774-legado-lecciones-de-hombres-poderosos-front.jpg",
+        "downloads":  486,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Liderazgo, Estrategia \u0026 Desarrollo Personal",
+                           "vibe":  "Estratégico, Histórico, Ambicioso \u0026 Firme",
+                           "keyConcepts":  [
+                                               "Principios de Autoridad y Respeto Genuino",
+                                               "Templanza y Visión a Largo Plazo",
+                                               "Lecciones de Liderazgo de Grandes Estrategas",
+                                               "Construcción de un Legado Personal"
+                                           ],
+                           "targetAudience":  "Lectores interesados en liderazgo, historia estratégica y desarrollo personal.",
+                           "aiSummary":  "Compendio de 286 páginas sobre liderazgo, poder personal y carácter."
+                       }
+    },
+    {
+        "id":  2775,
+        "title":  "Manual de dibujo arquitectónico (5.ª edición)",
+        "author":  "Francis D. K. Ching",
+        "category":  "Creatividad \u0026 Diseño",
+        "subtopic":  "Dibujo Técnico, Proyecciones, Perspectiva, Sombras y Presentación",
+        "format":  "pdf",
+        "pdf":  "https://raw.githubusercontent.com/sebastianemanuel967-star/BIBLIOTYAN/large-pdfs/pdfs/b2775_manual-de-dibujo-arquitectonico-francis-ching.pdf",
+        "pages":  273,
+        "year":  2016,
+        "language":  "Español",
+        "description":  "Quinta edición revisada y ampliada del manual clásico de Francis D. K. Ching. Domina las convenciones gráficas de la arquitectura: trazado, grosores de línea, proyecciones ortogonales, axonométricas, perspectiva cónica, estudio de sombras y rotulación.",
+        "cover":  "covers/c-2775-manual-de-dibujo-arquitectonico-ching-front.jpg",
+        "downloads":  494,
+        "featured":  true,
+        "collection":  "Colección Creatividad e Innovación",
+        "aiAnalysis":  {
+                           "genre":  "Arquitectura, Dibujo Técnico \u0026 Representación Gráfica",
+                           "vibe":  "Técnico, Preciso, Didáctico \u0026 Clásico",
+                           "keyConcepts":  [
+                                               "Jerarquía de Líneas y Convenciones Gráficas",
+                                               "Plantas, Cortes y Alzados Arquitectónicos",
+                                               "Sistemas Axonométricos e Isométricos",
+                                               "Construcción de Perspectiva y Sombras"
+                                           ],
+                           "targetAudience":  "Estudiantes de arquitectura, dibujantes técnicos e interioristas.",
+                           "aiSummary":  "Edición ampliada del clásico manual gráfico de Francis D. K. Ching (273 pp., GG)."
+                       }
+    },
+    {
+        "id":  2776,
+        "title":  "Memento Mori: Recuerda tu muerte",
+        "author":  "Hombres Peligrosos",
+        "category":  "Espiritualidad \u0026 Filosofía",
+        "subtopic":  "Estoicismo, Finitud, Sentido de Urgencia y Claridad Vital",
+        "format":  "pdf",
+        "pdf":  "https://raw.githubusercontent.com/sebastianemanuel967-star/BIBLIOTYAN/large-pdfs/pdfs/b2776_memento-mori-recuerda-tu-muerte-hombres-peligrosos.pdf",
+        "pages":  341,
+        "year":  2024,
+        "language":  "Español",
+        "description":  "Obra inspirada en la máxima estoica del \u0027Memento Mori\u0027: recordar nuestra finitud no para temer, sino para vivir con claridad, valentía, desapego de lo trivial y absoluta fidelidad a lo que importa.",
+        "cover":  "covers/c-2776-memento-mori-recuerda-tu-muerte-front.jpg",
+        "downloads":  489,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Filosofía Estoica, Reflexión \u0026 Desarrollo Personal",
+                           "vibe":  "Profundo, Sobrio, Estoico \u0026 Liberador",
+                           "keyConcepts":  [
+                                               "La Conciencia de la Finitud como Brújula Vital",
+                                               "Soltar Preocupaciones Triviales",
+                                               "Vivir con Valentía y Coherencia",
+                                               "Sabiduría de Séneca y Marco Aurelio"
+                                           ],
+                           "targetAudience":  "Amantes del estoicismo práctico y la filosofía de vida.",
+                           "aiSummary":  "Tratado estoico contemporáneo de 341 páginas sobre el arte de vivir recordando la finitud."
+                       }
+    },
+    {
+        "id":  2777,
+        "title":  "Monografías de Arquitectura y Vivienda: Louis I. Kahn",
+        "author":  "Louis I. Kahn",
+        "category":  "Creatividad \u0026 Diseño",
+        "subtopic":  "Arquitectura Moderna, Luz, Materia, Monumentalidad y Obra Completa",
+        "format":  "pdf",
+        "pdf":  "https://raw.githubusercontent.com/sebastianemanuel967-star/BIBLIOTYAN/large-pdfs/pdfs/b2777_monografias-de-arquitectura-louis-i-kahn.pdf",
+        "pages":  109,
+        "year":  1993,
+        "language":  "Español",
+        "description":  "Edición monográfica A\u0026V dedicada al maestro de la arquitectura moderna Louis I. Kahn. Explora su filosofía poética de la luz y el silencio, la honestidad de los materiales y sus obras cumbres como el Instituto Salk, la Biblioteca Phillips Exeter y el Parlamento de Daca.",
+        "cover":  "covers/c-2777-monografias-arquitectura-louis-kahn-front.jpg",
+        "downloads":  487,
+        "featured":  true,
+        "collection":  "Colección Creatividad e Innovación",
+        "aiAnalysis":  {
+                           "genre":  "Arquitectura Moderna, Monografía \u0026 Diseño",
+                           "vibe":  "Poético, Monumental, Culto \u0026 Visual",
+                           "keyConcepts":  [
+                                               "Silencio y Luz en la Arquitectura de Kahn",
+                                               "Espacios Servidores y Espacios Servidos",
+                                               "Honestidad Constructiva del Hormigón y Ladrillo",
+                                               "Análisis de Obras Maestras: Salk y Exeter"
+                                           ],
+                           "targetAudience":  "Arquitectos, historiadores del arte y apasionados por el diseño.",
+                           "aiSummary":  "Monografía A\u0026V (109 pp.) sobre la obra y pensamiento del gran arquitecto Louis I. Kahn."
+                       }
+    },
+    {
+        "id":  2778,
+        "title":  "Ragnarok: El camino de un hombre",
+        "author":  "Hombres Peligrosos",
+        "category":  "Desarrollo Personal",
+        "subtopic":  "Forja del Carácter, Disciplina, Honor y Superación Personal",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2778_ragnarok-el-camino-de-un-hombre-hombres-peligrosos.pdf",
+        "pages":  230,
+        "year":  2024,
+        "language":  "Español",
+        "description":  "Manual de transformación personal centrado en forjar carácter, disciplina física y mental, sentido del honor y determinación para afrontar las batallas cotidianas con firmeza.",
+        "cover":  "covers/c-2778-ragnarok-el-camino-de-un-hombre-front.jpg",
+        "downloads":  484,
+        "featured":  true,
+        "collection":  "Colección Crecimiento y Éxito",
+        "aiAnalysis":  {
+                           "genre":  "Desarrollo Personal, Carácter \u0026 Disciplina",
+                           "vibe":  "Épico, Firme, Motivador \u0026 Directo",
+                           "keyConcepts":  [
+                                               "Forja del Carácter y Autodominio",
+                                               "Disciplina por Encima de la Motivación",
+                                               "Honor, Palabra y Responsabilidad",
+                                               "Superación de la Comodidad"
+                                           ],
+                           "targetAudience":  "Lectores que buscan disciplina, carácter y superación personal.",
+                           "aiSummary":  "Guía de 230 páginas sobre autodominio, disciplina y fortaleza masculina."
+                       }
     }
 ]
