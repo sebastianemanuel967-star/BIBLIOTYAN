@@ -42401,5 +42401,34 @@
                            "targetAudience":  "Lectores que buscan disciplina, carácter y superación personal.",
                            "aiSummary":  "Guía de 230 páginas sobre autodominio, disciplina y fortaleza masculina."
                        }
+    },
+    {
+        "id":  2779,
+        "title":  "El acto de crear: Una manera de ser",
+        "author":  "Rick Rubin",
+        "category":  "Creatividad \u0026 Diseño",
+        "subtopic":  "Proceso Creativo, Intuición, Arte, Presencia y Sensibilidad",
+        "format":  "pdf",
+        "pdf":  "pdfs/b2779_el-acto-de-crear-rick-rubin.pdf",
+        "pages":  158,
+        "year":  2023,
+        "language":  "Español",
+        "description":  "Obra maestra sobre la creatividad escrita por el legendario productor musical Rick Rubin. Lejos de fórmulas técnicas, explora cómo sintonizar con la sensibilidad, observar el mundo sin prejuicios, atravesar bloqueos creativos y convertir la vida cotidiana en un acto continuo de creación.",
+        "cover":  "covers/c-2779-el-acto-de-crear-rick-rubin-front.jpg",
+        "downloads":  499,
+        "featured":  true,
+        "collection":  "Colección Creatividad e Innovación",
+        "aiAnalysis":  {
+                           "genre":  "Creatividad, Filosofía del Arte \u0026 Inspiración",
+                           "vibe":  "Meditativo, Profundo, Minimalista \u0026 Luminoso",
+                           "keyConcepts":  [
+                                               "Sintonizar con la Fuente Creativa",
+                                               "La Conciencia como Antena de Ideas",
+                                               "Experimentación Sin Miedo al Juicio",
+                                               "El Arte de Escuchar y Observar"
+                                           ],
+                           "targetAudience":  "Artistas, músicos, diseñadores, escritores y cualquier persona que desee vivir creativamente.",
+                           "aiSummary":  "Tratado espiritual y práctico de Rick Rubin (158 pp.) sobre la naturaleza de la creatividad y el ser artista."
+                       }
     }
 ]
